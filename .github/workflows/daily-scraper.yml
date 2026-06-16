@@ -1,0 +1,60 @@
+name: Daily Groww Fund Page Scraper
+
+on:
+  # Scheduled trigger — 9:15 AM IST = 03:45 UTC
+  schedule:
+    - cron: "45 3 * * *"
+
+  # Manual trigger — run from GitHub Actions UI or via API
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Comma-separated URLs to scrape (or 'all' for all 5)"
+        required: false
+        default: "all"
+
+env:
+  OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+  QDRANT_URL: ${{ secrets.QDRANT_URL }}
+  QDRANT_API_KEY: ${{ secrets.QDRANT_API_KEY }}
+
+jobs:
+  scrape-and-embed:
+    name: Scrape Groww Pages & Update Vector DB
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Install Playwright browsers
+        run: playwright install chromium --with-deps
+
+      - name: Run scraping service
+        run: |
+          python -m scripts.run_scraper \
+            --urls "${{ github.event.inputs.urls || 'all' }}" \
+            --log-level INFO
+
+      - name: Upload scrape report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scrape-report-${{ github.run_id }}
+          path: reports/scrape_report_*.json
+          retention-days: 30
+
+      - name: Post failure notification
+        if: failure()
+        run: |
+          echo "::error::Scraping workflow failed. Check logs for details."

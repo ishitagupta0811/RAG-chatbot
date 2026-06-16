@@ -1,0 +1,24 @@
+{
+  "run_id": "scrape-run-1781353406",
+  "trigger_type": "manual_cli",
+  "started_at": "2026-06-13T12:23:26Z",
+  "completed_at": "2026-06-13T12:23:37Z",
+  "status": "success",
+  "total_urls": 1,
+  "urls_updated": 1,
+  "urls_skipped": 0,
+  "urls_failed": 0,
+  "chunks_upserted": 12,
+  "details": [
+    {
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+      "scheme_slug": "hdfc-mid-cap-fund-direct-growth",
+      "status": "dry_run_success",
+      "sections_checked": 9,
+      "sections_updated": 9,
+      "sections_skipped": 0,
+      "chunks_added": 12,
+      "error": null
+    }
+  ]
+}
