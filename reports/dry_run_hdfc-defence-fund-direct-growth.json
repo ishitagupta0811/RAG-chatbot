@@ -1,0 +1,93 @@
+{
+  "scheme_name": "HDFC Defence Fund Direct Growth",
+  "scheme_slug": "hdfc-defence-fund-direct-growth",
+  "scheme_stats": {
+    "nav": 29.2,
+    "nav_date": "16 Jun '26",
+    "min_sip": 100.0,
+    "fund_size_cr": 9724.27,
+    "expense_ratio": 0.88,
+    "groww_rating": null,
+    "riskometer_rating": "Very High"
+  },
+  "scraped_at": "2026-06-17T12:44:29Z",
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "section_category": "fund_overview",
+      "token_count": 194,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Fund Overview]\nAbout HDFC Defence Fund Direct Growth\nHDFC Defence Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Priya Ranjan is the Current Fund Manager of HDFC Defence Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 16 Jun 2026 is \u20b929.20. The HDFC Defence Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Exit load of 1%, if redeemed within 1 year.\n...Read more\nInvestment Objective\nThe scheme seeks to provide long-term capital appreciation by investing predominantly in equity and equity related securities of Defence & allied sector companies.\nFund benchmark\nNifty India Defence Total Return Index\nScheme Information Document(SID)"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "nav",
+      "token_count": 58,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Nav]\nNAV: 16 Jun '26\n\u20b929.20\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b99,724.27 Cr\nExpense ratio\n0.88%\nRating\n--"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "returns",
+      "token_count": 197,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 6M 1Y 3Y All\nFund returns +26.1% +11.7% +42.4% +42.2%\nCategory average (Equity Thematic) -1.9% +1.7% +16.0% --\nRank (Equity Thematic) -- 9 1 --\n\n| Name | 6M | 1Y | 3Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +26.1% | +11.7% | +42.4% | +42.2% |\n| Category average (Equity Thematic) | -1.9% | +1.7% | +16.0% | -- |\n| Rank (Equity Thematic) | -- | 9 | 1 | -- |"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "expense_ratio",
+      "token_count": 59,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Expense Ratio]\nNAV: 16 Jun '26\n\u20b929.20\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b99,724.27 Cr\nExpense ratio\n0.88%\nRating\n--"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "minimum_investment",
+      "token_count": 44,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Minimum Investment]\nMinimum investments\nMin. for 1st investment\nNot Supported\nMin. for 2nd investment\nNot Supported\nMin. for SIP\n\u20b9100"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "asset_allocation",
+      "token_count": 454,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Asset Allocation]\nHDFC Flexi Cap Direct Plan Growth\nHDFC Value Fund Direct Plan Growth\nHDFC Low Duration Fund Direct Growth\nHDFC Focused Fund Direct Growth\nHDFC Floating Rate Debt Fund Direct Plan Growth\nHDFC Balanced Advantage Fund Direct Growth\nHDFC Dynamic Debt Fund Direct Plan Growth\nHDFC Medium Term Debt Fund Direct Growth\nHDFC Income Fund Direct Growth\nHDFC Infrastructure Fund Direct Growth\nHDFC Corporate Bond Fund Direct Plan Growth\nHDFC Hybrid Debt Fund Direct Growth\nHDFC Mid Cap Fund Direct Growth\nHDFC Equity Savings Direct Plan Growth\nHDFC Multi Asset Allocation Fund Direct Growth\nHDFC Hybrid Equity Fund Direct Plan Growth\nHDFC Short Term Debt Fund Direct Plan Growth\nHDFC ELSS Tax Saver Fund Direct Plan Growth\nHDFC Large Cap Fund Direct Growth\nHDFC Credit Risk Debt Fund Direct Growth\nHDFC Banking and PSU Debt Fund Direct Growth\nHDFC Arbitrage Fund Direct Growth\nHDFC Large and Mid Cap Fund Direct Growth\nHDFC Small Cap Fund Direct Growth\nHDFC Ultra Short Term Fund Direct Growth\nHDFC Liquid Direct Plan Growth\nHDFC Overnight Fund Direct Growth\nHDFC Money Market Fund Direct Growth\nHDFC Retirement Savings Fund Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Debt Plan Direct Growth\nHDFC Housing Opportunities Fund Direct Growth\nHDFC Banking & Financial Services Fund Direct Growth\nHDFC Multi Cap Fund Direct Growth\nHDFC Business Cycle Fund Direct Growth\nHDFC Long Duration Debt Fund Direct Growth\nHDFC MNC Fund Direct Growth\nHDFC Defence Fund Direct Growth\nHDFC Consumption Fund Direct Growth\nHDFC Transportation and Logistics Fund Direct Growth\nHDFC Technology Fund Direct Growth\nHDFC Pharma And Healthcare Fund Direct Growth\nHDFC Manufacturing Fund Direct Growth\nHDFC Children's Fund Direct Plan\nHDFC Innovation Fund Direct Growth\nHDFC Diversified Equity All Cap Active FoF Direct Growth"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "fund_manager",
+      "token_count": 558,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Fund Manager]\nFund management\nPR\nPriya Ranjan\nApr 2025 - Present\nView details\nEducation\nMr. Ranjan is B.E(Computer Science) and PGDBM (Finance).\nExperience\nHe has over 14 years of experience in equity research.\nAlso manages these schemes\nHDFC Gilt Fund Direct Growth\nHDFC Dividend Yield Fund Direct Growth\nHDFC Defence Fund Direct Growth\nHDFC Transportation and Logistics Fund Direct Growth\nDM\nDhruv Muchhal\nJun 2023 - Present\nView details\nEducation\nMr. Dhruv has done B.Com, CA and CFA\nExperience\nPrior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells\nAlso manages these schemes\nHDFC Flexi Cap Direct Plan Growth\nHDFC Value Fund Direct Plan Growth\nHDFC Low Duration Fund Direct Growth\nHDFC Focused Fund Direct Growth\nHDFC Floating Rate Debt Fund Direct Plan Growth\nHDFC Balanced Advantage Fund Direct Growth\nHDFC Dynamic Debt Fund Direct Plan Growth\nHDFC Medium Term Debt Fund Direct Growth\nHDFC Income Fund Direct Growth\nHDFC Infrastructure Fund Direct Growth\nHDFC Corporate Bond Fund Direct Plan Growth\nHDFC Hybrid Debt Fund Direct Growth\nHDFC Mid Cap Fund Direct Growth\nHDFC Equity Savings Direct Plan Growth\nHDFC Multi Asset Allocation Fund Direct Growth\nHDFC Hybrid Equity Fund Direct Plan Growth\nHDFC Short Term Debt Fund Direct Plan Growth\nHDFC ELSS Tax Saver Fund Direct Plan Growth\nHDFC Large Cap Fund Direct Growth\nHDFC Credit Risk Debt Fund Direct Growth\nHDFC Banking and PSU Debt Fund Direct Growth\nHDFC Arbitrage Fund Direct Growth\nHDFC Large and Mid Cap Fund Direct Growth\nHDFC Small Cap Fund Direct Growth\nHDFC Ultra Short Term Fund Direct Growth\nHDFC Liquid Direct Plan Growth\nHDFC Overnight Fund Direct Growth\nHDFC Money Market Fund Direct Growth\nHDFC Retirement Savings Fund Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Debt Plan Direct Growth\nHDFC Housing Opportunities Fund Direct Growth\nHDFC Banking & Financial Services Fund Direct Growth\nHDFC Multi Cap Fund Direct Growth\nHDFC Business Cycle Fund Direct Growth\nHDFC Long Duration Debt Fund Direct Growth\nHDFC MNC Fund Direct Growth\nHDFC Defence Fund Direct Growth"
+    },
+    {
+      "chunk_index": 2,
+      "section_category": "fund_manager",
+      "token_count": 209,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Fund Manager]\nHDFC Consumption Fund Direct Growth\n\nHDFC Transportation and Logistics Fund Direct Growth\n\nHDFC Technology Fund Direct Growth\n\nHDFC Pharma And Healthcare Fund Direct Growth\n\nHDFC Manufacturing Fund Direct Growth\n\nHDFC Children's Fund Direct Plan\n\nHDFC Innovation Fund Direct Growth\n\nHDFC Diversified Equity All Cap Active FoF Direct Growth\n\nRB\n\nRahul Baijal\n\nApr 2025 - Present\n\nView details\n\nEducation\n\nMr. Baijal has done PGDM(MBA) from IIM Calcutta and is an engineering graduate of Delhi college of Engineering\n\nExperience\n\nPrior to joining HDFC Mutual Fund, he has worked with Sundaram Mutual Fund, Bharti AXA Life Insurance, TVF Capital, HSBC Securities, Credit Suisse Securities & Standard Chartered Bank.\n\nAlso manages these schemes\n\nHDFC Large Cap Fund Direct Growth\n\nHDFC Business Cycle Fund Direct Growth\n\nHDFC Defence Fund Direct Growth"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "benchmark",
+      "token_count": 27,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Benchmark]\nFund benchmark\nNifty India Defence Total Return Index\nScheme Information Document(SID)"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "holdings",
+      "token_count": 364,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Holdings]\nHoldings (25)\nName Sector Instruments Assets\nBharat Electronics Ltd Industrials Equity 15.48%\nBharat Forge Ltd Consumer Discretionary Equity 14.39%\nHindustan Aeronautics Ltd Industrials Equity 12.06%\nSolar Industries India Ltd Materials Equity 11.97%\nMTAR Technologies Ltd Industrials Equity 6.08%\nAstra Microwave Products Ltd Technology Equity 5.93%\nBEML Ltd Industrials Equity 5.06%\nEicher Motors Ltd Consumer Discretionary Equity 4.07%\nBharat Dynamics Ltd Industrials Equity 4.03%\nPremier Explosives Ltd Materials Equity 3.31%\nMazagon Dock Shipbuilders Ltd Industrials Equity 2.91%\nCentum Electronics Ltd Industrials Equity 2.53%\nCyient DLM Ltd. Industrials Equity 2.38%\nBosch Ltd Consumer Discretionary Equity 2.31%\nData Patterns (India) Ltd Industrials Equity 2.20%\nRepo Unspecified Repo 1.89%\nSEDEMAC Mechatronics Ltd. Industrials Equity 0.88%\nAequs Ltd. Technology Equity 0.79%\nPower Mech Projects Ltd Industrials Equity 0.78%\nideaForge Technology Ltd. Industrials Equity 0.28%\nRishabh Instruments Ltd. Industrials Equity 0.21%\nJNK India Ltd. Industrials Equity 0.21%\nTata Motors Ltd Industrials Equity 0.20%\nDiffusion Engineers Ltd. Industrials Equity 0.19%\nNet Payables Unspecified Net Payables -0.14%\nSee Less"
+    },
+    {
+      "chunk_index": 2,
+      "section_category": "holdings",
+      "token_count": 486,
+      "is_table": false,
+      "text": "[HDFC Defence Fund Direct Growth | Holdings]\n| Name | Sector | Instruments | Assets |\n| --- | --- | --- | --- |\n| Bharat Electronics Ltd | Industrials | Equity | 15.48% |\n| Bharat Forge Ltd | Consumer Discretionary | Equity | 14.39% |\n| Hindustan Aeronautics Ltd | Industrials | Equity | 12.06% |\n| Solar Industries India Ltd | Materials | Equity | 11.97% |\n| MTAR Technologies Ltd | Industrials | Equity | 6.08% |\n| Astra Microwave Products Ltd | Technology | Equity | 5.93% |\n| BEML Ltd | Industrials | Equity | 5.06% |\n| Eicher Motors Ltd | Consumer Discretionary | Equity | 4.07% |\n| Bharat Dynamics Ltd | Industrials | Equity | 4.03% |\n| Premier Explosives Ltd | Materials | Equity | 3.31% |\n| Mazagon Dock Shipbuilders Ltd | Industrials | Equity | 2.91% |\n| Centum Electronics Ltd | Industrials | Equity | 2.53% |\n| Cyient DLM Ltd. | Industrials | Equity | 2.38% |\n| Bosch Ltd | Consumer Discretionary | Equity | 2.31% |\n| Data Patterns (India) Ltd | Industrials | Equity | 2.20% |\n| Repo | Unspecified | Repo | 1.89% |\n| SEDEMAC Mechatronics Ltd. | Industrials | Equity | 0.88% |\n| Aequs Ltd. | Technology | Equity | 0.79% |\n| Power Mech Projects Ltd | Industrials | Equity | 0.78% |\n| ideaForge Technology Ltd. | Industrials | Equity | 0.28% |\n| Rishabh Instruments Ltd. | Industrials | Equity | 0.21% |\n| JNK India Ltd. | Industrials | Equity | 0.21% |\n| Tata Motors Ltd | Industrials | Equity | 0.20% |\n| Diffusion Engineers Ltd. | Industrials | Equity | 0.19% |\n| Net Payables | Unspecified | Net Payables | -0.14% |"
+    }
+  ]
+}

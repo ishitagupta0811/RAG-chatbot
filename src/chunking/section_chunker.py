@@ -24,16 +24,14 @@ SECTION_RULES = {
 }
 
 class SectionChunker:
-    def __init__(self, model_name: str = "text-embedding-3-small", max_tokens: int = 800, overlap_tokens: int = 100):
+    def __init__(self, model_name: str = "BAAI/bge-small-en-v1.5", max_tokens: int = 500, overlap_tokens: int = 50):
         self.max_tokens = max_tokens
         self.overlap_tokens = overlap_tokens
-        try:
-            self.tokenizer = tiktoken.encoding_for_model(model_name)
-        except Exception:
-            self.tokenizer = tiktoken.get_encoding("cl100k_base")
+        import tiktoken
+        self.tokenizer = tiktoken.get_encoding("cl100k_base")
 
     def count_tokens(self, text: str) -> int:
-        """Counts the number of tokens in a text block."""
+        """Counts the number of tokens in a text block using tiktoken proxy."""
         return len(self.tokenizer.encode(text))
 
     def clean_text(self, text: str) -> str:

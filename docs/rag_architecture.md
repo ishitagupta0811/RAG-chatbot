@@ -29,7 +29,7 @@ flowchart TD
         HTMLParser --> ChangeDetector{Content Changed?}
         ChangeDetector -- "Yes" --> Chunker[Metadata-Enriched Chunker]
         ChangeDetector -- "No / Unchanged" --> SkipLog[Skip & Log]
-        Chunker --> Embedder[Embedding Generator <br/> text-embedding-3-small]
+        Chunker --> Embedder[Embedding Generator <br/> bge-small-en-v1.5]
         Embedder --> VectorDB[(Vector DB: Qdrant / Pinecone)]
     end
     
@@ -296,7 +296,7 @@ The following secrets must be configured in the repository's **Settings → Secr
 
 | Secret Name | Purpose |
 | :--- | :--- |
-| `OPENAI_API_KEY` | API key for `text-embedding-3-small` embedding generation. |
+| `OPENAI_API_KEY` | API key for LLM generation (only required if utilizing OpenAI GPT models). |
 | `QDRANT_URL` | Qdrant Cloud cluster URL (e.g., `https://xyz.us-east.aws.cloud.qdrant.io`). |
 | `QDRANT_API_KEY` | Qdrant Cloud API key for authenticated upserts. |
 
@@ -475,7 +475,7 @@ Sending the entire raw history of a multi-turn chat to the RAG pipeline leads to
 | **Web Scraping** | `Playwright` (Chromium headless) | Required for JS-rendered Groww pages; reliable full-page rendering. |
 | **Scheduler** | GitHub Actions (`schedule` + `workflow_dispatch`) | Serverless cron — no infra to manage; runs at 9:15 AM IST daily; manual trigger via UI/API. |
 | **Vector DB** | Qdrant (or local Chroma for dev) | Fast metadata filtering, payload support, highly scalable. |
-| **Embeddings** | `text-embedding-3-small` (OpenAI) | Cost-effective, high quality, dimension configurable. |
+| **Embeddings** | `bge-small-en-v1.5` (BAAI) | Free, runs locally via sentence-transformers, 384 dimensions. |
 | **LLM (Orchestrator)**| `gemini-1.5-flash` or `gpt-4o-mini` | Low latency, low cost, excellent instruction-following capabilities. |
 | **PII Redaction** | `Microsoft Presidio` + Custom Regex | Industry-standard local PII detection. |
 | **Evaluation** | `ragas` or `TruLens` | Framework for checking retrieval precision (Context Precision, Faithfulness). |

@@ -154,13 +154,13 @@ flowchart TD
 
     Input["Cleaned Section Text <br/> + Section Label"] --> TokenCount{Token Count?}
 
-    TokenCount -- "≤ 800 tokens" --> SingleChunk["Keep as Single Chunk <br/> (No Splitting Needed)"]
-    TokenCount -- "> 800 tokens" --> ContainsTable{"Contains <br/> Markdown Table?"}
+    TokenCount -- "≤ 500 tokens" --> SingleChunk["Keep as Single Chunk <br/> (No Splitting Needed)"]
+    TokenCount -- "> 500 tokens" --> ContainsTable{"Contains <br/> Markdown Table?"}
 
     ContainsTable -- "Yes" --> TableSplit["Split Table from Prose <br/> Store Table as Separate Chunk"]
-    ContainsTable -- "No" --> RecursiveSplit["Recursive Character Split <br/> chunk_size=600, overlap=100"]
+    ContainsTable -- "No" --> RecursiveSplit["Recursive Character Split <br/> chunk_size=400, overlap=50"]
 
-    TableSplit --> SubChunkCheck{Sub-chunk <br/> > 800 tokens?}
+    TableSplit --> SubChunkCheck{Sub-chunk <br/> > 500 tokens?}
     RecursiveSplit --> SubChunkCheck
 
     SubChunkCheck -- "Yes" --> RecursiveSplit
@@ -179,9 +179,9 @@ flowchart TD
 | Rule | Detail |
 | :--- | :--- |
 | **Primary boundary** | Section boundaries from the Groww page (each section = 1 chunk if it fits). |
-| **Max chunk size** | **800 tokens** (measured via `tiktoken` with `cl100k_base` encoding to match OpenAI embedding tokenization). |
+| **Max chunk size** | **500 tokens** (measured via Hugging Face `AutoTokenizer` to match BAAI/bge-small-en-v1.5 tokenization). |
 | **Min chunk size** | **50 tokens**. Sections smaller than this are merged with the next section of the same scheme. |
-| **Overlap** | **100 tokens** overlap between sub-chunks *only* when recursive splitting is applied. No overlap for single-section chunks. |
+| **Overlap** | **50 tokens** overlap between sub-chunks *only* when recursive splitting is applied. No overlap for single-section chunks. |
 | **Table isolation** | If a section contains a Markdown table mixed with prose, the table is extracted as its own chunk (with `is_table: true` metadata). This prevents table rows from being split across chunk boundaries. |
 | **Context header** | Every chunk is prefixed with a 1-line context header (see Section 4.3) so that each chunk is self-contained even outside of its original page context. |
 
@@ -237,7 +237,7 @@ AUM: ₹33,847 Cr (as of May 2026)
 Launch Date: April 03, 2008
 ```
 
-Since this is ≤800 tokens, it stays as a **single chunk** — no splitting needed.
+Since this is ≤500 tokens, it stays as a **single chunk** — no splitting needed.
 
 ### 4.5. Large Section Splitting Example
 
@@ -343,10 +343,10 @@ Each cleaned, chunked, metadata-enriched text block is converted into a dense ve
 
 | Parameter | Value | Rationale |
 | :--- | :--- | :--- |
-| **Model** | `text-embedding-3-small` (OpenAI) | Best cost-to-quality ratio for short factual text. |
-| **Dimensions** | 1536 (default) | Full dimensionality retained for maximum precision on a small corpus. |
-| **Max Input Tokens** | 8191 tokens | Far above our chunk limit of 800 tokens — no truncation risk. |
-| **Cost** | ~$0.02 per 1M tokens | With 5 fund pages × ~10 sections × ~500 tokens avg = ~25,000 tokens per full scrape ≈ $0.0005 per run. |
+| **Model** | `BAAI/bge-small-en-v1.5` (Local) | State-of-the-art open-source model running locally, no API cost or network latency. |
+| **Dimensions** | 384 | Compact vector space optimal for speed and storage on a small corpus. |
+| **Max Input Tokens** | 512 tokens | Aligned with our maximum chunk size of 500 tokens. |
+| **Cost** | $0.00 (Local Execution) | Zero cost per run, runs entirely on CPU/GPU locally. |
 
 ### 6.2. Embedding Input Construction
 
@@ -369,30 +369,27 @@ The context header ensures that the vector encodes **both** the scheme identity 
 To optimize API call efficiency and respect rate limits:
 
 ```python
-import openai
+from sentence_transformers import SentenceTransformer
 from typing import List
 
-BATCH_SIZE = 50  # OpenAI supports up to 2048 inputs per call
+BATCH_SIZE = 50
 
-async def embed_chunks(chunks: List[dict]) -> List[dict]:
-    """Embeds chunks in batches and returns chunks with vectors attached."""
+def embed_chunks(chunks: List[dict]) -> List[dict]:
+    """Embeds chunks locally in batches and returns chunks with vectors attached."""
+    model = SentenceTransformer("BAAI/bge-small-en-v1.5")
+    texts = [chunk["text"] for chunk in chunks]
     
-    all_results = []
+    embeddings = model.encode(
+        texts,
+        batch_size=BATCH_SIZE,
+        normalize_embeddings=True,
+        show_progress_bar=False
+    )
     
-    for i in range(0, len(chunks), BATCH_SIZE):
-        batch = chunks[i : i + BATCH_SIZE]
-        texts = [chunk["text"] for chunk in batch]
+    for chunk, vector in zip(chunks, embeddings.tolist()):
+        chunk["vector"] = vector
         
-        response = await openai.embeddings.create(
-            model="text-embedding-3-small",
-            input=texts,
-        )
-        
-        for chunk, embedding_data in zip(batch, response.data):
-            chunk["vector"] = embedding_data.embedding
-            all_results.append(chunk)
-    
-    return all_results
+    return chunks
 ```
 
 ### 6.4. Estimated Corpus Size
@@ -401,12 +398,12 @@ async def embed_chunks(chunks: List[dict]) -> List[dict]:
 | :--- | :--- |
 | Number of Groww pages | 5 |
 | Sections per page | ~10–12 |
-| Avg chunks per section | ~1.2 (most sections are short enough for single chunks) |
-| **Total chunks (est.)** | **~60–70** |
-| Avg tokens per chunk | ~400 |
+| Avg chunks per section | ~1.3 (slightly higher due to 500 token limit) |
+| **Total chunks (est.)** | **~75–85** |
+| Avg tokens per chunk | ~300 |
 | **Total tokens per full embed run** | **~25,000–28,000** |
-| **Embedding API cost per run** | **< $0.001** |
-| **Daily cost (365 days)** | **< $0.37 / year** |
+| **Embedding API cost per run** | **$0.00 (Local)** |
+| **Daily cost (365 days)** | **$0.00 / year** |
 
 > This is an extremely small corpus. Embedding costs are negligible, making it viable to re-embed the entire corpus daily if needed (rather than implementing differential updates), though the content-hash-based change detection is still preferred for correctness.
 
@@ -430,7 +427,7 @@ client = QdrantClient(url="http://localhost:6333")
 client.recreate_collection(
     collection_name="mutual_fund_chunks",
     vectors_config=VectorParams(
-        size=1536,                    # text-embedding-3-small dimensions
+        size=384,                     # BAAI/bge-small-en-v1.5 dimensions
         distance=Distance.COSINE,     # Cosine similarity for normalized vectors
     ),
 )
@@ -483,8 +480,8 @@ After a full scrape and embed run, the collection looks like:
 ```
 Collection: mutual_fund_chunks
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
- Vectors:        ~65 points
- Dimensions:     1536
+ Vectors:        ~80 points
+ Dimensions:     384
  Distance:       Cosine
  Payload Indexes: scheme_name (keyword), section_category (keyword), is_table (bool)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -527,9 +524,9 @@ flowchart TD
     Scrape --> Raw["Raw: Exit Load - 1% for <br/> redemption within 1 year"]
     Raw --> Clean["Stage 1: Clean & Normalize <br/> Remove HTML, normalize ₹"]
     Clean --> Classify["Stage 2: Classify → exit_load"]
-    Classify --> Chunk["Stage 3: ≤800 tokens → Single Chunk <br/> Prepend: [HDFC Defence Fund | Exit Load]"]
+    Classify --> Chunk["Stage 3: ≤500 tokens → Single Chunk <br/> Prepend: [HDFC Defence Fund | Exit Load]"]
     Chunk --> Meta["Stage 4: Attach Metadata <br/> chunk_id, source_url, scheme_name, etc."]
-    Meta --> Embed["Stage 5: text-embedding-3-small <br/> → 1536-dim vector"]
+    Meta --> Embed["Stage 5: bge-small-en-v1.5 <br/> → 384-dim vector"]
     Embed --> Store["Stage 6: Upsert to Qdrant <br/> ID: hdfc-defence-fund__exit_load__001"]
 
     class Scrape,Clean,Classify,Chunk,Meta,Embed,Store stage;
@@ -545,7 +542,7 @@ flowchart TD
 | **Stage 2 Output** | `section_category = "exit_load"` |
 | **Stage 3 Output** | `"[HDFC Defence Fund – Direct Growth \| Exit Load]\nExit Load: If units are redeemed within 1 year from the date of allotment — 1% of applicable NAV. If redeemed after 1 year — Nil."` (142 tokens, single chunk) |
 | **Stage 4 Output** | Metadata payload attached (see Section 5.1) |
-| **Stage 5 Output** | `[0.0123, -0.0456, 0.0789, ...]` (1536 floats) |
+| **Stage 5 Output** | `[0.0123, -0.0456, 0.0789, ...]` (384 floats) |
 | **Stage 6 Output** | Upserted to Qdrant as point ID `hdfc-defence-fund-direct-growth__exit_load__001` |
 
 ---
@@ -557,7 +554,7 @@ flowchart TD
 | Section text is empty after cleaning | Skip chunk creation. Log warning: `"Empty section after cleaning: {scheme} / {section}"`. |
 | Section has < 50 tokens | Merge with the next section of the same scheme. If it's the last section, keep it as-is with a `"short_chunk": true` metadata flag. |
 | Table has no headers | Infer headers from column content or use generic `Col 1, Col 2, ...` headers. Log for manual review. |
-| Embedding API returns error (rate limit / 5xx) | Retry with exponential backoff (3 retries, 2s → 4s → 8s). If all retries fail, skip the batch and log error. Already-embedded chunks from this run are NOT rolled back. |
+| Embedding error (local execution failure) | Retry with exponential backoff. If local inference fails repeatedly, skip block and log error. Already-embedded chunks from this run are NOT rolled back. |
 | Qdrant upsert fails | Retry up to 3 times. On persistent failure, write the failed chunks to a local JSON fallback file for manual re-ingestion. |
 | Duplicate section scraped (e.g., Groww page shows same data twice) | Deterministic `chunk_id` ensures the duplicate overwrites the original — no extra vectors created. |
 | A scheme page adds a completely new section type | The section classifier falls back to `"general_info"`. The chunk is still indexed and retrievable; the team should update the taxonomy periodically. |
@@ -568,9 +565,9 @@ flowchart TD
 
 | Component | Library / Tool | Version / Notes |
 | :--- | :--- | :--- |
-| Tokenizer | `tiktoken` (`cl100k_base`) | Must match the OpenAI embedding model's tokenizer exactly. |
-| Embedding Model | `text-embedding-3-small` (OpenAI API) | 1536 dimensions, $0.02/1M tokens. |
+| Tokenizer | HuggingFace `AutoTokenizer` | Pretrained `BAAI/bge-small-en-v1.5` tokenizer with `tiktoken` fallback. |
+| Embedding Model | `BAAI/bge-small-en-v1.5` | 384 dimensions, runs locally via `sentence-transformers`. |
 | Vector DB | `Qdrant` (via `qdrant-client`) | Local Docker or Qdrant Cloud. Payload indexing on `scheme_name`, `section_category`. |
-| Chunking | Custom Python module | Section-aware + recursive fallback. Uses `tiktoken` for token counting. |
+| Chunking | Custom Python module | Section-aware + recursive fallback. Uses model tokenizer for token counting. |
 | Table Parser | `BeautifulSoup4` or custom HTML-to-Markdown converter | Converts `<table>` elements to Markdown pipe syntax. |
 | Hashing | `hashlib` (SHA-256) | For content deduplication and change detection. |

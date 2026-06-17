@@ -1,0 +1,86 @@
+{
+  "scheme_name": "HDFC Silver ETF FoF Direct Growth",
+  "scheme_slug": "hdfc-silver-etf-fof-direct-growth",
+  "scheme_stats": {
+    "nav": 40.78,
+    "nav_date": "16 Jun '26",
+    "min_sip": 100.0,
+    "fund_size_cr": 4893.86,
+    "expense_ratio": 0.22,
+    "groww_rating": null,
+    "riskometer_rating": "Very High"
+  },
+  "scraped_at": "2026-06-17T12:44:05Z",
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "section_category": "fund_overview",
+      "token_count": 208,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Fund Overview]\nAbout HDFC Silver ETF FoF Direct Growth\nHDFC Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 16 Jun 2026 is \u20b940.78. The HDFC Silver ETF FoF Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1%, if redeemed within 15 days.\n...Read more\nInvestment Objective\nThe scheme is seek to capital appreciation by investing in units of HDFC Silver ETF (HSETF).\nFund benchmark\nDomestic Price of Silver\nScheme Information Document(SID)"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "nav",
+      "token_count": 60,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Nav]\nNAV: 16 Jun '26\n\u20b940.78\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b94,893.86 Cr\nExpense ratio\n0.22%\nRating\n--"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "returns",
+      "token_count": 199,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 6M 1Y 3Y All\nFund returns +27.0% +125.8% +48.3% +47.6%\nCategory average (Commodities Silver) +115.7% +154.8% +47.1% --\nRank (Commodities Silver) -- 6 3 --\n\n| Name | 6M | 1Y | 3Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +27.0% | +125.8% | +48.3% | +47.6% |\n| Category average (Commodities Silver) | +115.7% | +154.8% | +47.1% | -- |\n| Rank (Commodities Silver) | -- | 6 | 3 | -- |"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "expense_ratio",
+      "token_count": 61,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Expense Ratio]\nNAV: 16 Jun '26\n\u20b940.78\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b94,893.86 Cr\nExpense ratio\n0.22%\nRating\n--"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "minimum_investment",
+      "token_count": 48,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Minimum Investment]\nMinimum investments\nMin. for 1st investment\n\u20b9100\nMin. for 2nd investment\n\u20b9100\nMin. for SIP\n\u20b9100"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "asset_allocation",
+      "token_count": 407,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Asset Allocation]\nHDFC Gold ETF Fund of Fund Direct Plan Growth\nHDFC Balanced Advantage Fund Direct Growth\nHDFC NIFTY 50 Index Fund Direct Growth\nHDFC BSE Sensex Index Fund Direct Growth\nHDFC Equity Savings Direct Plan Growth\nHDFC Multi Asset Allocation Fund Direct Growth\nHDFC Arbitrage Fund Direct Growth\nHDFC Retirement Savings Fund Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Debt Plan Direct Growth\nHDFC NIFTY 50 ETF IDCW\nHDFC NIFTY50 Equal Weight Index Fund Direct Growth\nHDFC Developed World Overseas Equity Passive FoF Direct Growth\nHDFC NIFTY Next 50 Index Fund Direct Growth\nHDFC NIFTY 100 Index Fund Direct Growth\nHDFC NIFTY 100 Equal Weight Index Fund Direct Growth\nHDFC Silver ETF FoF Direct Growth\nHDFC NIFTY Midcap 150 Index Fund Direct Growth\nHDFC Nifty Smallcap 250 Index Fund Direct Growth\nHDFC BSE 500 Index Fund Direct Growth\nHDFC BSE Sensex ETF\nHDFC NIFTY200 Momentum 30 Index Fund Direct Growth\nHDFC NIFTY Realty Index Fund Direct Growth\nHDFC NIFTY100 Low Volatility 30 Index Fund Direct Growth\nHDFC Nifty500 Multicap 50:25:25 Index Fund Direct Growth\nHDFC Nifty LargeMidcap 250 Index Fund Direct Growth\nHDFC Nifty India Digital Index Fund Direct Growth\nHDFC Nifty100 Quality 30 Index Fund Direct Growth\nHDFC Nifty Top 20 Equal Weight Index Fund Direct Growth\nHDFC BSE India Sector Leaders Index Fund Direct Growth\nHDFC Nifty India Consumption Index Fund Direct Growth"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "fund_manager",
+      "token_count": 526,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Fund Manager]\nFund management\nAA\nArun Agarwal\nFeb 2023 - Present\nView details\nEducation\nMr. Agarwal is a B.Com. and Chartered Accountant\nExperience\nPrior to joining HDFC Asset Management Company Limited, he has worked with SBI Funds Management Pvt. Ltd., ICICI Bank Limited, UTI Asset Management Pvt. Ltd.\nAlso manages these schemes\nHDFC Gold ETF Fund of Fund Direct Plan Growth\nHDFC Balanced Advantage Fund Direct Growth\nHDFC NIFTY 50 Index Fund Direct Growth\nHDFC BSE Sensex Index Fund Direct Growth\nHDFC Equity Savings Direct Plan Growth\nHDFC Multi Asset Allocation Fund Direct Growth\nHDFC Arbitrage Fund Direct Growth\nHDFC Retirement Savings Fund Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Debt Plan Direct Growth\nHDFC NIFTY 50 ETF IDCW\nHDFC NIFTY50 Equal Weight Index Fund Direct Growth\nHDFC Developed World Overseas Equity Passive FoF Direct Growth\nHDFC NIFTY Next 50 Index Fund Direct Growth\nHDFC NIFTY 100 Index Fund Direct Growth\nHDFC NIFTY 100 Equal Weight Index Fund Direct Growth\nHDFC Silver ETF FoF Direct Growth\nHDFC NIFTY Midcap 150 Index Fund Direct Growth\nHDFC Nifty Smallcap 250 Index Fund Direct Growth\nHDFC BSE 500 Index Fund Direct Growth\nHDFC BSE Sensex ETF\nHDFC NIFTY200 Momentum 30 Index Fund Direct Growth\nHDFC NIFTY Realty Index Fund Direct Growth\nHDFC NIFTY100 Low Volatility 30 Index Fund Direct Growth\nHDFC Nifty500 Multicap 50:25:25 Index Fund Direct Growth\nHDFC Nifty LargeMidcap 250 Index Fund Direct Growth\nHDFC Nifty India Digital Index Fund Direct Growth\nHDFC Nifty100 Quality 30 Index Fund Direct Growth\nHDFC Nifty Top 20 Equal Weight Index Fund Direct Growth\nHDFC BSE India Sector Leaders Index Fund Direct Growth\nHDFC Nifty India Consumption Index Fund Direct Growth\nNM\nNandita Menezes\nMar 2025 - Present\nView details\nEducation\nCA (ICAI, INDIA), B.Com (University of Mumbai)\nExperience"
+    },
+    {
+      "chunk_index": 2,
+      "section_category": "fund_manager",
+      "token_count": 412,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Fund Manager]\nPrior to joining HDFC AMC, she was associated with S.V. Ghatalia & Associates LLP.\n\nAlso manages these schemes\n\nHDFC Gold ETF Fund of Fund Direct Plan Growth\n\nHDFC Balanced Advantage Fund Direct Growth\n\nHDFC NIFTY 50 Index Fund Direct Growth\n\nHDFC BSE Sensex Index Fund Direct Growth\n\nHDFC Equity Savings Direct Plan Growth\n\nHDFC Multi Asset Allocation Fund Direct Growth\n\nHDFC Arbitrage Fund Direct Growth\n\nHDFC Retirement Savings Fund Equity Plan Direct Growth\n\nHDFC Retirement Savings Fund Hybrid Equity Plan Direct Growth\n\nHDFC Retirement Savings Fund Hybrid Debt Plan Direct Growth\n\nHDFC NIFTY50 Equal Weight Index Fund Direct Growth\n\nHDFC Developed World Overseas Equity Passive FoF Direct Growth\n\nHDFC NIFTY Next 50 Index Fund Direct Growth\n\nHDFC NIFTY 100 Index Fund Direct Growth\n\nHDFC NIFTY 100 Equal Weight Index Fund Direct Growth\n\nHDFC Silver ETF FoF Direct Growth\n\nHDFC NIFTY Midcap 150 Index Fund Direct Growth\n\nHDFC Nifty Smallcap 250 Index Fund Direct Growth\n\nHDFC BSE 500 Index Fund Direct Growth\n\nHDFC NIFTY200 Momentum 30 Index Fund Direct Growth\n\nHDFC NIFTY Realty Index Fund Direct Growth\n\nHDFC NIFTY100 Low Volatility 30 Index Fund Direct Growth\n\nHDFC Nifty500 Multicap 50:25:25 Index Fund Direct Growth\n\nHDFC Nifty LargeMidcap 250 Index Fund Direct Growth\n\nHDFC Nifty India Digital Index Fund Direct Growth\n\nHDFC Nifty100 Quality 30 Index Fund Direct Growth\n\nHDFC Nifty Top 20 Equal Weight Index Fund Direct Growth\n\nHDFC BSE India Sector Leaders Index Fund Direct Growth\n\nHDFC Nifty India Consumption Index Fund Direct Growth"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "benchmark",
+      "token_count": 27,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Benchmark]\nFund benchmark\nDomestic Price of Silver\nScheme Information Document(SID)"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "holdings",
+      "token_count": 132,
+      "is_table": false,
+      "text": "[HDFC Silver ETF FoF Direct Growth | Holdings]\nHoldings (3)\nName Sector Instruments Assets\nHDFC Silver ETF Regular - Growth Unspecified Mutual Fund 100.05%\nRepo Unspecified Repo 0.37%\nNet Payables Unspecified Net Payables -0.42%\n\n| Name | Sector | Instruments | Assets |\n| --- | --- | --- | --- |\n| HDFC Silver ETF Regular - Growth | Unspecified | Mutual Fund | 100.05% |\n| Repo | Unspecified | Repo | 0.37% |\n| Net Payables | Unspecified | Net Payables | -0.42% |"
+    }
+  ]
+}

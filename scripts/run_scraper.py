@@ -85,8 +85,7 @@ def main():
 
     if db_enabled:
         if not openai_key:
-            logger.error("Missing critical configuration: OPENAI_API_KEY is not set.")
-            sys.exit(1)
+            logger.warning("OPENAI_API_KEY is not set. This is acceptable for local BGE embeddings, but will be needed for LLM generation.")
 
         try:
             embedder = Embedder(api_key=openai_key)

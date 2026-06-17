@@ -1,0 +1,121 @@
+{
+  "scheme_name": "HDFC Small Cap Fund Direct Growth",
+  "scheme_slug": "hdfc-small-cap-fund-direct-growth",
+  "scheme_stats": {
+    "nav": 156.09,
+    "nav_date": "16 Jun '26",
+    "min_sip": 100.0,
+    "fund_size_cr": 38809.48,
+    "expense_ratio": 0.76,
+    "groww_rating": 4,
+    "riskometer_rating": "Very High"
+  },
+  "scraped_at": "2026-06-17T12:44:37Z",
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "section_category": "fund_overview",
+      "token_count": 205,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Fund Overview]\nAbout HDFC Small Cap Fund Direct Growth\nHDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 16 Jun 2026 is \u20b9156.09. The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1% if redeemed within 1 year\n...Read more\nInvestment Objective\nThe scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.\nFund benchmark\nBSE 250 SmallCap Total Return Index\nScheme Information Document(SID)"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "nav",
+      "token_count": 59,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Nav]\nNAV: 16 Jun '26\n\u20b9156.09\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b938,809.48 Cr\nExpense ratio\n0.76%\nRating\n4"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "returns",
+      "token_count": 200,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 3Y 5Y 10Y All\nFund returns +14.6% +17.3% +18.7% +18.5%\nCategory average (Equity Small Cap) +19.7% +22.6% +16.1% --\nRank (Equity Small Cap) 29 16 4 --\n\n| Name | 3Y | 5Y | 10Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +14.6% | +17.3% | +18.7% | +18.5% |\n| Category average (Equity Small Cap) | +19.7% | +22.6% | +16.1% | -- |\n| Rank (Equity Small Cap) | 29 | 16 | 4 | -- |"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "expense_ratio",
+      "token_count": 60,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Expense Ratio]\nNAV: 16 Jun '26\n\u20b9156.09\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b938,809.48 Cr\nExpense ratio\n0.76%\nRating\n4"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "minimum_investment",
+      "token_count": 47,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Minimum Investment]\nMinimum investments\nMin. for 1st investment\n\u20b9100\nMin. for 2nd investment\n\u20b9100\nMin. for SIP\n\u20b9100"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "asset_allocation",
+      "token_count": 39,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Asset Allocation]\nEquity / Debt / Cash split\nEquity\n89.88%\nCash\n10.12%\n\u20b938,809 Cr"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "fund_manager",
+      "token_count": 552,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Fund Manager]\nFund management\nDM\nDhruv Muchhal\nJun 2023 - Present\nView details\nEducation\nMr. Dhruv has done B.Com, CA and CFA\nExperience\nPrior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells\nAlso manages these schemes\nHDFC Flexi Cap Direct Plan Growth\nHDFC Value Fund Direct Plan Growth\nHDFC Low Duration Fund Direct Growth\nHDFC Focused Fund Direct Growth\nHDFC Floating Rate Debt Fund Direct Plan Growth\nHDFC Balanced Advantage Fund Direct Growth\nHDFC Dynamic Debt Fund Direct Plan Growth\nHDFC Medium Term Debt Fund Direct Growth\nHDFC Income Fund Direct Growth\nHDFC Infrastructure Fund Direct Growth\nHDFC Corporate Bond Fund Direct Plan Growth\nHDFC Hybrid Debt Fund Direct Growth\nHDFC Mid Cap Fund Direct Growth\nHDFC Equity Savings Direct Plan Growth\nHDFC Multi Asset Allocation Fund Direct Growth\nHDFC Hybrid Equity Fund Direct Plan Growth\nHDFC Short Term Debt Fund Direct Plan Growth\nHDFC ELSS Tax Saver Fund Direct Plan Growth\nHDFC Large Cap Fund Direct Growth\nHDFC Credit Risk Debt Fund Direct Growth\nHDFC Banking and PSU Debt Fund Direct Growth\nHDFC Arbitrage Fund Direct Growth\nHDFC Large and Mid Cap Fund Direct Growth\nHDFC Small Cap Fund Direct Growth\nHDFC Ultra Short Term Fund Direct Growth\nHDFC Liquid Direct Plan Growth\nHDFC Overnight Fund Direct Growth\nHDFC Money Market Fund Direct Growth\nHDFC Retirement Savings Fund Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Debt Plan Direct Growth\nHDFC Housing Opportunities Fund Direct Growth\nHDFC Banking & Financial Services Fund Direct Growth\nHDFC Multi Cap Fund Direct Growth\nHDFC Business Cycle Fund Direct Growth\nHDFC Long Duration Debt Fund Direct Growth\nHDFC MNC Fund Direct Growth\nHDFC Defence Fund Direct Growth\nHDFC Consumption Fund Direct Growth\nHDFC Transportation and Logistics Fund Direct Growth\nHDFC Technology Fund Direct Growth\nHDFC Pharma And Healthcare Fund Direct Growth\nHDFC Manufacturing Fund Direct Growth\nHDFC Children's Fund Direct Plan\nHDFC Innovation Fund Direct Growth\nHDFC Diversified Equity All Cap Active FoF Direct Growth\nCS\nChirag Setalvad"
+    },
+    {
+      "chunk_index": 2,
+      "section_category": "fund_manager",
+      "token_count": 103,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Fund Manager]\nJun 2014 - Present\n\nView details\n\nEducation\n\nMr. Setalvad is a B. Sc and MBA from University of North Carolina.\n\nExperience\n\nPrior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.\n\nAlso manages these schemes\n\nHDFC Mid Cap Fund Direct Growth\n\nHDFC Small Cap Fund Direct Growth\n\nHDFC Children's Fund Direct Plan"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "holdings",
+      "token_count": 497,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Holdings]\nHoldings (85)\nName Sector Instruments Assets\nRepo Unspecified Repo 10.28%\nFirstsource Solutions Ltd Industrials Equity 3.92%\nAster DM Healthcare Ltd Healthcare Equity 3.80%\nBank Of Baroda Financial Equity 3.24%\nGabriel India Ltd Consumer Discretionary Equity 2.77%\neClerx Services Ltd Technology Equity 2.45%\nEris Lifesciences Ltd Healthcare Equity 2.37%\nFortis Healthcare Ltd Healthcare Equity 2.26%\nKrishna Institute Of Medical Sciences Ltd Healthcare Equity 2.18%\nIndian Bank Financial Equity 2.08%\nApar Industries Ltd Diversified Equity 1.71%\nThe Great Eastern Shipping Company Ltd Energy & Utilities Equity 1.66%\nTimken India Ltd Industrials Equity 1.63%\nKalpataru Power Transmission Ltd Industrials Equity 1.56%\nThe Federal Bank Ltd Financial Equity 1.55%\nHome First Finance Company India Ltd Financial Equity 1.47%\nPower Mech Projects Ltd Industrials Equity 1.42%\nPVR Ltd Consumer Discretionary Equity 1.42%\nVardhman Textiles Ltd Consumer Discretionary Equity 1.40%\nSudarshan Chemical Industries Ltd Materials Equity 1.40%\nSuprajit Engineering Ltd Consumer Discretionary Equity 1.39%\nAkzo Nobel India Ltd Materials Equity 1.39%\nGodrej Consumer Products Ltd Consumer Staples Equity 1.38%\nSonata Software Ltd Technology Equity 1.37%\nCity Union Bank Ltd Financial Equity 1.32%\nDodla Dairy Ltd Consumer Staples Equity 1.30%\nVishal Mega Mart Ltd. Consumer Staples Equity 1.29%\nChalet Hotels Ltd Consumer Discretionary Equity 1.27%\nSharda Cropchem Ltd Materials Equity 1.26%\nMahindra CIE Automotive Ltd Consumer Discretionary Equity 1.25%\nBlue Dart Express Ltd Industrials Equity 1.24%\nFiem Industries Ltd Consumer Discretionary Equity 1.23%\nEquitas Small Finance Bank Ltd Financial Equity 1.23%\nAditya Vision Ltd Consumer Discretionary Equity 1.21%\nPearl Global Industries Ltd Consumer Discretionary Equity 1.19%\nJK Tyre & Industries Ltd Consumer Discretionary Equity 1.14%"
+    },
+    {
+      "chunk_index": 2,
+      "section_category": "holdings",
+      "token_count": 500,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Holdings]\nTransport Corporation Of India Ltd Industrials Equity 1.13%\nLG Balakrishnan & Brothers Ltd Industrials Equity 1.08%\nZensar Technologies Ltd Technology Equity 1.07%\nTega Industries Ltd Industrials Equity 1.06%\nChambal Fertilisers & Chemicals Ltd Materials Equity 1.03%\nVoltamp Transformers Ltd Industrials Equity 0.98%\nUTI Asset Management Company Ltd Financial Equity 0.94%\nShoppers Stop Ltd Consumer Discretionary Equity 0.91%\nKirloskar Ferrous Industries Ltd Materials Equity 0.89%\nVRL Logistics Ltd Industrials Equity 0.87%\nNRB Bearings Ltd Industrials Equity 0.83%\nTata Steel Ltd Materials Equity 0.83%\nRedtape Ltd Consumer Discretionary Equity 0.81%\nRedington Ltd Technology Equity 0.78%\nBajaj Consumer Care Ltd Consumer Staples Equity 0.78%\nLumax Industries Ltd Consumer Discretionary Equity 0.77%\nIndigo Paints Ltd Materials Equity 0.77%\nVijaya Diagnostic Centre Ltd Healthcare Equity 0.74%\nThe Anup Engineering Ltd Industrials Equity 0.70%\nDHFL VYSYA HOUSING FINANCE LIMITED EQ Financial Equity 0.69%\nPNC Infratech Ltd Industrials Equity 0.69%\nKEC International Ltd Diversified Equity 0.64%\nSKF India (Industrial) Ltd Industrials Equity 0.62%\nAwfis Space Solutions Ltd. Industrials Equity 0.56%\nKei Industries Ltd Industrials Equity 0.54%\nMastek Ltd Technology Equity 0.53%\nBajaj Electricals Ltd Consumer Discretionary Equity 0.51%\nWakefit Innovations Ltd. Consumer Discretionary Equity 0.49%\nUnichem Laboratories Ltd Healthcare Equity 0.49%\nGateway Distriparks Ltd Industrials Equity 0.49%\nInsecticides (India) Ltd Materials Equity 0.49%\nVesuvius India Ltd Industrials Equity 0.47%\nSKF India Ltd Industrials Equity 0.47%\nLa Opala RG Ltd Consumer Discretionary Equity 0.44%\nIon Exchange (India) Ltd Industrials Equity 0.44%"
+    },
+    {
+      "chunk_index": 3,
+      "section_category": "holdings",
+      "token_count": 211,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Holdings]\nGMM Pfaudler Ltd Industrials Equity 0.42%\n\nGujarat Pipavav Port Ltd Industrials Equity 0.36%\n\nG R Infraprojects Ltd Industrials Equity 0.35%\n\nEmami Ltd Consumer Staples Equity 0.35%\n\nGNA Axles Ltd Consumer Discretionary Equity 0.31%\n\nIFGL Refractories Ltd Industrials Equity 0.29%\n\nBrainbees Solutions Ltd. Consumer Discretionary Equity 0.29%\n\nDB Corp Ltd Industrials Equity 0.26%\n\nSula Vineyards Ltd Consumer Staples Equity 0.24%\n\nGoodyear India Ltd Consumer Discretionary Equity 0.24%\n\nBEML Ltd Industrials Equity 0.18%\n\nCarborundum Universal Ltd Materials Equity 0.17%\n\nTCI Express Ltd Industrials Equity 0.14%\n\nNet Payables Unspecified Net Payables -0.16%\n\nSee Less"
+    },
+    {
+      "chunk_index": 4,
+      "section_category": "holdings",
+      "token_count": 485,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Holdings]\n| Name | Sector | Instruments | Assets |\n| --- | --- | --- | --- |\n| Repo | Unspecified | Repo | 10.28% |\n| Firstsource Solutions Ltd | Industrials | Equity | 3.92% |\n| Aster DM Healthcare Ltd | Healthcare | Equity | 3.80% |\n| Bank Of Baroda | Financial | Equity | 3.24% |\n| Gabriel India Ltd | Consumer Discretionary | Equity | 2.77% |\n| eClerx Services Ltd | Technology | Equity | 2.45% |\n| Eris Lifesciences Ltd | Healthcare | Equity | 2.37% |\n| Fortis Healthcare Ltd | Healthcare | Equity | 2.26% |\n| Krishna Institute Of Medical Sciences Ltd | Healthcare | Equity | 2.18% |\n| Indian Bank | Financial | Equity | 2.08% |\n| Apar Industries Ltd | Diversified | Equity | 1.71% |\n| The Great Eastern Shipping Company Ltd | Energy & Utilities | Equity | 1.66% |\n| Timken India Ltd | Industrials | Equity | 1.63% |\n| Kalpataru Power Transmission Ltd | Industrials | Equity | 1.56% |\n| The Federal Bank Ltd | Financial | Equity | 1.55% |\n| Home First Finance Company India Ltd | Financial | Equity | 1.47% |\n| Power Mech Projects Ltd | Industrials | Equity | 1.42% |\n| PVR Ltd | Consumer Discretionary | Equity | 1.42% |\n| Vardhman Textiles Ltd | Consumer Discretionary | Equity | 1.40% |\n| Sudarshan Chemical Industries Ltd | Materials | Equity | 1.40% |\n| Suprajit Engineering Ltd | Consumer Discretionary | Equity | 1.39% |\n| Akzo Nobel India Ltd | Materials | Equity | 1.39% |\n| Godrej Consumer Products Ltd | Consumer Staples | Equity | 1.38% |\n| Sonata Software Ltd | Technology | Equity | 1.37% |\n| City Union Bank Ltd | Financial | Equity | 1.32% |\n| Dodla Dairy Ltd | Consumer Staples | Equity | 1.30% |"
+    },
+    {
+      "chunk_index": 5,
+      "section_category": "holdings",
+      "token_count": 497,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Holdings]\n| Vishal Mega Mart Ltd. | Consumer Staples | Equity | 1.29% |\n| Chalet Hotels Ltd | Consumer Discretionary | Equity | 1.27% |\n| Sharda Cropchem Ltd | Materials | Equity | 1.26% |\n| Mahindra CIE Automotive Ltd | Consumer Discretionary | Equity | 1.25% |\n| Blue Dart Express Ltd | Industrials | Equity | 1.24% |\n| Fiem Industries Ltd | Consumer Discretionary | Equity | 1.23% |\n| Equitas Small Finance Bank Ltd | Financial | Equity | 1.23% |\n| Aditya Vision Ltd | Consumer Discretionary | Equity | 1.21% |\n| Pearl Global Industries Ltd | Consumer Discretionary | Equity | 1.19% |\n| JK Tyre & Industries Ltd | Consumer Discretionary | Equity | 1.14% |\n| Transport Corporation Of India Ltd | Industrials | Equity | 1.13% |\n| LG Balakrishnan & Brothers Ltd | Industrials | Equity | 1.08% |\n| Zensar Technologies Ltd | Technology | Equity | 1.07% |\n| Tega Industries Ltd | Industrials | Equity | 1.06% |\n| Chambal Fertilisers & Chemicals Ltd | Materials | Equity | 1.03% |\n| Voltamp Transformers Ltd | Industrials | Equity | 0.98% |\n| UTI Asset Management Company Ltd | Financial | Equity | 0.94% |\n| Shoppers Stop Ltd | Consumer Discretionary | Equity | 0.91% |\n| Kirloskar Ferrous Industries Ltd | Materials | Equity | 0.89% |\n| VRL Logistics Ltd | Industrials | Equity | 0.87% |\n| NRB Bearings Ltd | Industrials | Equity | 0.83% |\n| Tata Steel Ltd | Materials | Equity | 0.83% |\n| Redtape Ltd | Consumer Discretionary | Equity | 0.81% |\n| Redington Ltd | Technology | Equity | 0.78% |\n| Bajaj Consumer Care Ltd | Consumer Staples | Equity | 0.78% |\n| Lumax Industries Ltd | Consumer Discretionary | Equity | 0.77% |"
+    },
+    {
+      "chunk_index": 6,
+      "section_category": "holdings",
+      "token_count": 493,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Holdings]\n| Indigo Paints Ltd | Materials | Equity | 0.77% |\n| Vijaya Diagnostic Centre Ltd | Healthcare | Equity | 0.74% |\n| The Anup Engineering Ltd | Industrials | Equity | 0.70% |\n| DHFL VYSYA HOUSING FINANCE LIMITED EQ | Financial | Equity | 0.69% |\n| PNC Infratech Ltd | Industrials | Equity | 0.69% |\n| KEC International Ltd | Diversified | Equity | 0.64% |\n| SKF India (Industrial) Ltd | Industrials | Equity | 0.62% |\n| Awfis Space Solutions Ltd. | Industrials | Equity | 0.56% |\n| Kei Industries Ltd | Industrials | Equity | 0.54% |\n| Mastek Ltd | Technology | Equity | 0.53% |\n| Bajaj Electricals Ltd | Consumer Discretionary | Equity | 0.51% |\n| Wakefit Innovations Ltd. | Consumer Discretionary | Equity | 0.49% |\n| Unichem Laboratories Ltd | Healthcare | Equity | 0.49% |\n| Gateway Distriparks Ltd | Industrials | Equity | 0.49% |\n| Insecticides (India) Ltd | Materials | Equity | 0.49% |\n| Vesuvius India Ltd | Industrials | Equity | 0.47% |\n| SKF India Ltd | Industrials | Equity | 0.47% |\n| La Opala RG Ltd | Consumer Discretionary | Equity | 0.44% |\n| Ion Exchange (India) Ltd | Industrials | Equity | 0.44% |\n| GMM Pfaudler Ltd | Industrials | Equity | 0.42% |\n| Gujarat Pipavav Port Ltd | Industrials | Equity | 0.36% |\n| G R Infraprojects Ltd | Industrials | Equity | 0.35% |\n| Emami Ltd | Consumer Staples | Equity | 0.35% |\n| GNA Axles Ltd | Consumer Discretionary | Equity | 0.31% |\n| IFGL Refractories Ltd | Industrials | Equity | 0.29% |"
+    },
+    {
+      "chunk_index": 7,
+      "section_category": "holdings",
+      "token_count": 158,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Holdings]\n| Brainbees Solutions Ltd. | Consumer Discretionary | Equity | 0.29% |\n\n| DB Corp Ltd | Industrials | Equity | 0.26% |\n\n| Sula Vineyards Ltd | Consumer Staples | Equity | 0.24% |\n\n| Goodyear India Ltd | Consumer Discretionary | Equity | 0.24% |\n\n| BEML Ltd | Industrials | Equity | 0.18% |\n\n| Carborundum Universal Ltd | Materials | Equity | 0.17% |\n\n| TCI Express Ltd | Industrials | Equity | 0.14% |\n\n| Net Payables | Unspecified | Net Payables | -0.16% |"
+    }
+  ]
+}

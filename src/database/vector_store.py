@@ -26,7 +26,7 @@ class VectorStore:
                 self.client.recreate_collection(
                     collection_name=self.collection_name,
                     vectors_config=VectorParams(
-                        size=1536,  # text-embedding-3-small dimensions
+                        size=384,  # BAAI/bge-small-en-v1.5 dimensions
                         distance=Distance.COSINE
                     )
                 )
