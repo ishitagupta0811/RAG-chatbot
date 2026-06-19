@@ -30,7 +30,7 @@ flowchart TD
         ChangeDetector -- "Yes" --> Chunker[Metadata-Enriched Chunker]
         ChangeDetector -- "No / Unchanged" --> SkipLog[Skip & Log]
         Chunker --> Embedder[Embedding Generator <br/> bge-small-en-v1.5]
-        Embedder --> VectorDB[(Vector DB: Qdrant / Pinecone)]
+        Embedder --> VectorDB[(Vector DB: Chroma Cloud)]
     end
     
     %% Query & Execution Pipeline
@@ -164,8 +164,8 @@ Each extracted section is stored as a clean text block. Tabular data (e.g., asse
 *   **Alerting:** On any URL failure, an alert is dispatched (console log, or optionally webhook/email) so the team can investigate Groww page structure changes.
 
 ### 2.3. Chunking Strategy
-*   **Chunking Algorithm:** Section-Aware Chunking (preferred over blind recursive splitting). Each extracted section from a Groww page becomes a natural chunk boundary. If a section exceeds 800 tokens, apply recursive character splitting within the section.
-*   **Chunk Size:** Target: ~400–800 tokens per chunk.
+*   **Chunking Algorithm:** Section-Aware Chunking (preferred over blind recursive splitting). Each extracted section from a Groww page becomes a natural chunk boundary. If a section exceeds 500 tokens, apply recursive character splitting within the section.
+*   **Chunk Size:** Target: ~200–500 tokens per chunk.
 *   **Metadata Enrichment:** Every chunk **must** be stored with the following metadata keys:
     ```json
     {
@@ -216,8 +216,9 @@ on:
 
 env:
   OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-  QDRANT_URL: ${{ secrets.QDRANT_URL }}
-  QDRANT_API_KEY: ${{ secrets.QDRANT_API_KEY }}
+  CHROMA_API_KEY: ${{ secrets.CHROMA_API_KEY }}
+  CHROMA_TENANT: ${{ secrets.CHROMA_TENANT }}
+  CHROMA_DATABASE: ${{ secrets.CHROMA_DATABASE }}
 
 jobs:
   scrape-and-embed:
@@ -282,7 +283,7 @@ flowchart LR
         RunScraper --> UploadReport[Upload Scrape Report Artifact]
     end
 
-    RunScraper --> VectorDB[(Qdrant Cloud)]
+    RunScraper --> VectorDB[(Chroma Cloud)]
     UploadReport --> Artifacts[(GitHub Artifacts <br/> 30-day retention)]
 
     class Cron,Manual trigger;
@@ -297,8 +298,9 @@ The following secrets must be configured in the repository's **Settings → Secr
 | Secret Name | Purpose |
 | :--- | :--- |
 | `OPENAI_API_KEY` | API key for LLM generation (only required if utilizing OpenAI GPT models). |
-| `QDRANT_URL` | Qdrant Cloud cluster URL (e.g., `https://xyz.us-east.aws.cloud.qdrant.io`). |
-| `QDRANT_API_KEY` | Qdrant Cloud API key for authenticated upserts. |
+| `CHROMA_API_KEY` | Chroma Cloud API key (sourced from https://www.trychroma.com/ishitagupta0811/~/apikeys). |
+| `CHROMA_TENANT` | Chroma tenant ID (`ishitagupta0811`). |
+| `CHROMA_DATABASE` | Chroma database name (e.g., `default_database`). |
 
 #### 2.4.5. Scrape Run Logging & Reports
 Every scraping run (scheduled or manual) generates a JSON report artifact stored in GitHub Actions for 30 days:
@@ -337,6 +339,57 @@ The workflow can be triggered manually in two ways:
 #### 2.4.5. Freshness Guarantee
 *   **Metadata Update:** On each successful re-scrape, the `last_scraped_date` field in all affected chunk metadata is updated to the current date.
 *   **Response Footer:** The assistant's response footer (`"Last updated from sources: <date>"`) always reflects the `last_scraped_date` from the retrieved chunk, giving users transparency into data freshness.
+
+### 2.5. Vector Database & Indexing Strategy (Chroma Cloud)
+
+The scrapers and chunkers serialize chunks directly into Chroma Cloud:
+
+1. **Similarity Indexing (HNSW)**: The vector similarity space is indexed using the Hierarchical Navigable Small World (HNSW) algorithm. It is configured for Cosine distance in the collection parameters: `metadata={"hnsw:space": "cosine"}`.
+2. **HNSW Custom Tuning**: Chroma Cloud collection creation can optionally be customized via HNSW metadata:
+   - `"hnsw:construction_ef"`: controls indexing accuracy vs build time (default: 100).
+   - `"hnsw:M"`: maximum outgoing links per node in HNSW graph (default: 16).
+   - `"hnsw:search_ef"`: controls query time accuracy (default: 10).
+3. **Automatic Metadata Indexing**: Chroma Cloud automatically builds indices on all metadata keys (e.g., `scheme_name`, `scheme_slug`, `section_category`, `is_table`). This enables high-performance metadata pre-filtering without manual index schema declarations.
+4. **Deduplication ID Index**: Upserts target deterministic primary IDs: `{scheme_slug}__{section_category}__{chunk_index:03d}`. Chroma Cloud uses this ID as the index key to prevent duplicates and handle incremental updates idempotently.
+
+### 2.6. Phase 4.3: Vector Index — Local Chroma (PersistentClient)
+
+For deployment environments where a hosted vector database is not utilized, the system supports local execution using `chromadb.PersistentClient`. Both vectors and metadata live under a single directory on disk, ensuring local indexing runs match query-time retrieval structures.
+
+#### 2.6.1. Client & Directory Path
+- **Configuration**: The vector database path is stored in `data/chroma/` by default and is configurable via `INGEST_CHROMA_DIR` environment variables.
+- **Initialization**: A `chromadb.PersistentClient(path=INGEST_CHROMA_DIR)` is initialized, which creates the database folder structure automatically if it is missing. This pattern is consistent across local developers' machines and CI workflows.
+
+#### 2.6.2. Collection Setup & Dimensions
+- **Collection Name**: Configurable via `INGEST_CHROMA_COLLECTION` (e.g. `mf_faq_chunks`, `mf_faq_dev`).
+- **Configuration**: Fetched or initialized via `get_or_create_collection`.
+- **Properties**: Vectors are 384 dimensions matching `BAAI/bge-small-en-v1.5` embeddings, using Cosine similarity metric.
+
+#### 2.6.3. Metadata and Record Schema
+Every index entry is structured as follows:
+- **`id`**: Unique deterministic chunk ID (`{scheme_slug}__{section_category}__{chunk_index:03d}`) enabling idempotent updates.
+- **`embedding`**: Dense float vector of length 384.
+- **`document`**: Raw chunk text content.
+- **`metadata`**: Flat key-value parameters:
+  - `source_url`: Scraping origin link.
+  - `scheme_id` / `scheme_slug`: Slug of the mutual fund.
+  - `scheme_name`: Full fund scheme name.
+  - `amc`: Asset management company (always `HDFC Mutual Fund`).
+  - `source_type`: Corpus type (`groww_scheme_page`).
+  - `fetched_at` / `last_scraped_date`: ISO scrape date.
+  - `chunk_index`: Sequence position.
+  - `is_table`: Boolean.
+  - `run_id`: Unique ingestion run identifier.
+
+#### 2.6.4. Ingestion, Deletion & Purging
+- **Upsert Strategy**: Runs on daily scraper schedules. Changed or new items are upserted. To optimize execution, sections with matching `content_hash` vs. the existing index are skipped (no embedding calculation or write).
+- **Stale Data Deletion**: If a scheme is removed from the URLs registry, `collection.delete(where={"scheme_slug": scheme_slug})` is called to clean all entries matching that scheme.
+- **Operator Manifest**: On each run, a JSON manifest is written: `embedding_model_id`, `run_id`, `collection_name`, `chroma_persist_path`, `chunk_count`, `updated_at`, `indexed_at` so deployments know which directory files to copy/mount.
+
+#### 2.6.5. CI Pipeline Integration
+- After page scraping and chunking stages complete in GitHub Actions, the runner executes the vector indexing phase locally.
+- The GHA runner creates the persistent database under `data/chroma/` and uploads it (and the chunked outputs) as workflow artifacts.
+- Target production nodes mount or sync this persistent directory for local queries.
 
 ---
 
@@ -474,7 +527,7 @@ Sending the entire raw history of a multi-turn chat to the RAG pipeline leads to
 | **Backend API** | FastAPI (Python) | High-speed, native async support, autogenerated OpenAPI docs. |
 | **Web Scraping** | `Playwright` (Chromium headless) | Required for JS-rendered Groww pages; reliable full-page rendering. |
 | **Scheduler** | GitHub Actions (`schedule` + `workflow_dispatch`) | Serverless cron — no infra to manage; runs at 9:15 AM IST daily; manual trigger via UI/API. |
-| **Vector DB** | Qdrant (or local Chroma for dev) | Fast metadata filtering, payload support, highly scalable. |
+| **Vector DB** | Chroma Cloud (trychroma.com) | Official managed Chroma Cloud database service for high-availability vector indexing and automatic metadata filtering. |
 | **Embeddings** | `bge-small-en-v1.5` (BAAI) | Free, runs locally via sentence-transformers, 384 dimensions. |
 | **LLM (Orchestrator)**| `gemini-1.5-flash` or `gpt-4o-mini` | Low latency, low cost, excellent instruction-following capabilities. |
 | **PII Redaction** | `Microsoft Presidio` + Custom Regex | Industry-standard local PII detection. |

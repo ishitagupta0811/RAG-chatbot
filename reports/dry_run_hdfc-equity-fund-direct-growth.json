@@ -2,43 +2,43 @@
   "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
   "scheme_slug": "hdfc-equity-fund-direct-growth",
   "scheme_stats": {
-    "nav": 2182.94,
-    "nav_date": "16 Jun '26",
+    "nav": 2201.48,
+    "nav_date": "18 Jun '26",
     "min_sip": 100.0,
     "fund_size_cr": 101821.82,
     "expense_ratio": 0.78,
     "groww_rating": 5,
     "riskometer_rating": "Very High"
   },
-  "scraped_at": "2026-06-17T12:44:20Z",
+  "scraped_at": "2026-06-19T15:22:30Z",
   "chunks": [
     {
       "chunk_index": 1,
       "section_category": "fund_overview",
       "token_count": 213,
       "is_table": false,
-      "text": "[HDFC Flexi Cap Direct Plan Growth | Fund Overview]\nAbout HDFC Flexi Cap Direct Plan Growth\nHDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 16 Jun 2026 is \u20b92,182.94. The HDFC Flexi Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1% if redeemed within 1 year\n...Read more\nInvestment Objective\nThe scheme seeks to generate capital appreciation / income from a portfolio, predominantly invested in equity & equity related instruments.\nFund benchmark\nNIFTY 500 Total Return Index\nScheme Information Document(SID)"
+      "text": "[HDFC Flexi Cap Direct Plan Growth | Fund Overview]\nAbout HDFC Flexi Cap Direct Plan Growth\nHDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 18 Jun 2026 is \u20b92,201.48. The HDFC Flexi Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1% if redeemed within 1 year\n...Read more\nInvestment Objective\nThe scheme seeks to generate capital appreciation / income from a portfolio, predominantly invested in equity & equity related instruments.\nFund benchmark\nNIFTY 500 Total Return Index\nScheme Information Document(SID)"
     },
     {
       "chunk_index": 1,
       "section_category": "nav",
       "token_count": 64,
       "is_table": false,
-      "text": "[HDFC Flexi Cap Direct Plan Growth | Nav]\nNAV: 16 Jun '26\n\u20b92,182.94\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b91,01,821.82 Cr\nExpense ratio\n0.78%\nRating\n5"
+      "text": "[HDFC Flexi Cap Direct Plan Growth | Nav]\nNAV: 18 Jun '26\n\u20b92,201.48\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b91,01,821.82 Cr\nExpense ratio\n0.78%\nRating\n5"
     },
     {
       "chunk_index": 1,
       "section_category": "returns",
       "token_count": 205,
       "is_table": false,
-      "text": "[HDFC Flexi Cap Direct Plan Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 3Y 5Y 10Y All\nFund returns +17.9% +18.0% +16.7% +16.0%\nCategory average (Equity Flexi Cap) +16.0% +15.6% +13.5% --\nRank (Equity Flexi Cap) 10 4 3 --\n\n| Name | 3Y | 5Y | 10Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +17.9% | +18.0% | +16.7% | +16.0% |\n| Category average (Equity Flexi Cap) | +16.0% | +15.6% | +13.5% | -- |\n| Rank (Equity Flexi Cap) | 10 | 4 | 3 | -- |"
+      "text": "[HDFC Flexi Cap Direct Plan Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 3Y 5Y 10Y All\nFund returns +18.1% +18.6% +16.8% +16.0%\nCategory average (Equity Flexi Cap) +16.0% +15.6% +13.5% --\nRank (Equity Flexi Cap) 12 4 3 --\n\n| Name | 3Y | 5Y | 10Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +18.1% | +18.6% | +16.8% | +16.0% |\n| Category average (Equity Flexi Cap) | +16.0% | +15.6% | +13.5% | -- |\n| Rank (Equity Flexi Cap) | 12 | 4 | 3 | -- |"
     },
     {
       "chunk_index": 1,
       "section_category": "expense_ratio",
       "token_count": 65,
       "is_table": false,
-      "text": "[HDFC Flexi Cap Direct Plan Growth | Expense Ratio]\nNAV: 16 Jun '26\n\u20b92,182.94\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b91,01,821.82 Cr\nExpense ratio\n0.78%\nRating\n5"
+      "text": "[HDFC Flexi Cap Direct Plan Growth | Expense Ratio]\nNAV: 18 Jun '26\n\u20b92,201.48\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b91,01,821.82 Cr\nExpense ratio\n0.78%\nRating\n5"
     },
     {
       "chunk_index": 1,

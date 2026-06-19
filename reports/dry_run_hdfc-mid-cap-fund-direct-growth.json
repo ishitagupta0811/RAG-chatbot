@@ -2,43 +2,43 @@
   "scheme_name": "HDFC Mid Cap Fund Direct Growth",
   "scheme_slug": "hdfc-mid-cap-fund-direct-growth",
   "scheme_stats": {
-    "nav": 223.29,
-    "nav_date": "16 Jun '26",
+    "nav": 225.63,
+    "nav_date": "18 Jun '26",
     "min_sip": 100.0,
     "fund_size_cr": 97350.48,
     "expense_ratio": 0.76,
     "groww_rating": 5,
     "riskometer_rating": "Very High"
   },
-  "scraped_at": "2026-06-17T12:44:11Z",
+  "scraped_at": "2026-06-19T15:22:18Z",
   "chunks": [
     {
       "chunk_index": 1,
       "section_category": "fund_overview",
       "token_count": 208,
       "is_table": false,
-      "text": "[HDFC Mid Cap Fund Direct Growth | Fund Overview]\nAbout HDFC Mid Cap Fund Direct Growth\nHDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 16 Jun 2026 is \u20b9223.29. The HDFC Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1% if redeemed within 1 year.\n...Read more\nInvestment Objective\nThe scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.\nFund benchmark\nNIFTY Midcap 150 Total Return Index\nScheme Information Document(SID)"
+      "text": "[HDFC Mid Cap Fund Direct Growth | Fund Overview]\nAbout HDFC Mid Cap Fund Direct Growth\nHDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 18 Jun 2026 is \u20b9225.63. The HDFC Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1% if redeemed within 1 year.\n...Read more\nInvestment Objective\nThe scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.\nFund benchmark\nNIFTY Midcap 150 Total Return Index\nScheme Information Document(SID)"
     },
     {
       "chunk_index": 1,
       "section_category": "nav",
       "token_count": 59,
       "is_table": false,
-      "text": "[HDFC Mid Cap Fund Direct Growth | Nav]\nNAV: 16 Jun '26\n\u20b9223.29\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b997,350.48 Cr\nExpense ratio\n0.76%\nRating\n5"
+      "text": "[HDFC Mid Cap Fund Direct Growth | Nav]\nNAV: 18 Jun '26\n\u20b9225.63\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b997,350.48 Cr\nExpense ratio\n0.76%\nRating\n5"
     },
     {
       "chunk_index": 1,
       "section_category": "returns",
       "token_count": 200,
       "is_table": false,
-      "text": "[HDFC Mid Cap Fund Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 3Y 5Y 10Y All\nFund returns +20.6% +20.4% +18.8% +20.2%\nCategory average (Equity Mid Cap) +21.6% +21.5% +16.0% --\nRank (Equity Mid Cap) 14 5 5 --\n\n| Name | 3Y | 5Y | 10Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +20.6% | +20.4% | +18.8% | +20.2% |\n| Category average (Equity Mid Cap) | +21.6% | +21.5% | +16.0% | -- |\n| Rank (Equity Mid Cap) | 14 | 5 | 5 | -- |"
+      "text": "[HDFC Mid Cap Fund Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 3Y 5Y 10Y All\nFund returns +21.0% +21.1% +18.9% +20.3%\nCategory average (Equity Mid Cap) +21.6% +21.5% +16.0% --\nRank (Equity Mid Cap) 14 5 6 --\n\n| Name | 3Y | 5Y | 10Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +21.0% | +21.1% | +18.9% | +20.3% |\n| Category average (Equity Mid Cap) | +21.6% | +21.5% | +16.0% | -- |\n| Rank (Equity Mid Cap) | 14 | 5 | 6 | -- |"
     },
     {
       "chunk_index": 1,
       "section_category": "expense_ratio",
       "token_count": 60,
       "is_table": false,
-      "text": "[HDFC Mid Cap Fund Direct Growth | Expense Ratio]\nNAV: 16 Jun '26\n\u20b9223.29\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b997,350.48 Cr\nExpense ratio\n0.76%\nRating\n5"
+      "text": "[HDFC Mid Cap Fund Direct Growth | Expense Ratio]\nNAV: 18 Jun '26\n\u20b9225.63\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b997,350.48 Cr\nExpense ratio\n0.76%\nRating\n5"
     },
     {
       "chunk_index": 1,

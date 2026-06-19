@@ -2,43 +2,43 @@
   "scheme_name": "HDFC Small Cap Fund Direct Growth",
   "scheme_slug": "hdfc-small-cap-fund-direct-growth",
   "scheme_stats": {
-    "nav": 156.09,
-    "nav_date": "16 Jun '26",
+    "nav": 157.29,
+    "nav_date": "18 Jun '26",
     "min_sip": 100.0,
     "fund_size_cr": 38809.48,
-    "expense_ratio": 0.76,
+    "expense_ratio": 0.77,
     "groww_rating": 4,
     "riskometer_rating": "Very High"
   },
-  "scraped_at": "2026-06-17T12:44:37Z",
+  "scraped_at": "2026-06-19T15:22:52Z",
   "chunks": [
     {
       "chunk_index": 1,
       "section_category": "fund_overview",
       "token_count": 205,
       "is_table": false,
-      "text": "[HDFC Small Cap Fund Direct Growth | Fund Overview]\nAbout HDFC Small Cap Fund Direct Growth\nHDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 16 Jun 2026 is \u20b9156.09. The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1% if redeemed within 1 year\n...Read more\nInvestment Objective\nThe scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.\nFund benchmark\nBSE 250 SmallCap Total Return Index\nScheme Information Document(SID)"
+      "text": "[HDFC Small Cap Fund Direct Growth | Fund Overview]\nAbout HDFC Small Cap Fund Direct Growth\nHDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Dhruv Muchhal is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 18 Jun 2026 is \u20b9157.29. The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1% if redeemed within 1 year\n...Read more\nInvestment Objective\nThe scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.\nFund benchmark\nBSE 250 SmallCap Total Return Index\nScheme Information Document(SID)"
     },
     {
       "chunk_index": 1,
       "section_category": "nav",
       "token_count": 59,
       "is_table": false,
-      "text": "[HDFC Small Cap Fund Direct Growth | Nav]\nNAV: 16 Jun '26\n\u20b9156.09\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b938,809.48 Cr\nExpense ratio\n0.76%\nRating\n4"
+      "text": "[HDFC Small Cap Fund Direct Growth | Nav]\nNAV: 18 Jun '26\n\u20b9157.29\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b938,809.48 Cr\nExpense ratio\n0.77%\nRating\n4"
     },
     {
       "chunk_index": 1,
       "section_category": "returns",
       "token_count": 200,
       "is_table": false,
-      "text": "[HDFC Small Cap Fund Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 3Y 5Y 10Y All\nFund returns +14.6% +17.3% +18.7% +18.5%\nCategory average (Equity Small Cap) +19.7% +22.6% +16.1% --\nRank (Equity Small Cap) 29 16 4 --\n\n| Name | 3Y | 5Y | 10Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +14.6% | +17.3% | +18.7% | +18.5% |\n| Category average (Equity Small Cap) | +19.7% | +22.6% | +16.1% | -- |\n| Rank (Equity Small Cap) | 29 | 16 | 4 | -- |"
+      "text": "[HDFC Small Cap Fund Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 3Y 5Y 10Y All\nFund returns +14.9% +17.6% +18.8% +18.5%\nCategory average (Equity Small Cap) +19.7% +22.6% +16.1% --\nRank (Equity Small Cap) 29 17 4 --\n\n| Name | 3Y | 5Y | 10Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +14.9% | +17.6% | +18.8% | +18.5% |\n| Category average (Equity Small Cap) | +19.7% | +22.6% | +16.1% | -- |\n| Rank (Equity Small Cap) | 29 | 17 | 4 | -- |"
     },
     {
       "chunk_index": 1,
       "section_category": "expense_ratio",
       "token_count": 60,
       "is_table": false,
-      "text": "[HDFC Small Cap Fund Direct Growth | Expense Ratio]\nNAV: 16 Jun '26\n\u20b9156.09\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b938,809.48 Cr\nExpense ratio\n0.76%\nRating\n4"
+      "text": "[HDFC Small Cap Fund Direct Growth | Expense Ratio]\nNAV: 18 Jun '26\n\u20b9157.29\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b938,809.48 Cr\nExpense ratio\n0.77%\nRating\n4"
     },
     {
       "chunk_index": 1,
@@ -50,9 +50,9 @@
     {
       "chunk_index": 1,
       "section_category": "asset_allocation",
-      "token_count": 39,
+      "token_count": 455,
       "is_table": false,
-      "text": "[HDFC Small Cap Fund Direct Growth | Asset Allocation]\nEquity / Debt / Cash split\nEquity\n89.88%\nCash\n10.12%\n\u20b938,809 Cr"
+      "text": "[HDFC Small Cap Fund Direct Growth | Asset Allocation]\nHDFC Flexi Cap Direct Plan Growth\nHDFC Value Fund Direct Plan Growth\nHDFC Low Duration Fund Direct Growth\nHDFC Focused Fund Direct Growth\nHDFC Floating Rate Debt Fund Direct Plan Growth\nHDFC Balanced Advantage Fund Direct Growth\nHDFC Dynamic Debt Fund Direct Plan Growth\nHDFC Medium Term Debt Fund Direct Growth\nHDFC Income Fund Direct Growth\nHDFC Infrastructure Fund Direct Growth\nHDFC Corporate Bond Fund Direct Plan Growth\nHDFC Hybrid Debt Fund Direct Growth\nHDFC Mid Cap Fund Direct Growth\nHDFC Equity Savings Direct Plan Growth\nHDFC Multi Asset Allocation Fund Direct Growth\nHDFC Hybrid Equity Fund Direct Plan Growth\nHDFC Short Term Debt Fund Direct Plan Growth\nHDFC ELSS Tax Saver Fund Direct Plan Growth\nHDFC Large Cap Fund Direct Growth\nHDFC Credit Risk Debt Fund Direct Growth\nHDFC Banking and PSU Debt Fund Direct Growth\nHDFC Arbitrage Fund Direct Growth\nHDFC Large and Mid Cap Fund Direct Growth\nHDFC Small Cap Fund Direct Growth\nHDFC Ultra Short Term Fund Direct Growth\nHDFC Liquid Direct Plan Growth\nHDFC Overnight Fund Direct Growth\nHDFC Money Market Fund Direct Growth\nHDFC Retirement Savings Fund Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Equity Plan Direct Growth\nHDFC Retirement Savings Fund Hybrid Debt Plan Direct Growth\nHDFC Housing Opportunities Fund Direct Growth\nHDFC Banking & Financial Services Fund Direct Growth\nHDFC Multi Cap Fund Direct Growth\nHDFC Business Cycle Fund Direct Growth\nHDFC Long Duration Debt Fund Direct Growth\nHDFC MNC Fund Direct Growth\nHDFC Defence Fund Direct Growth\nHDFC Consumption Fund Direct Growth\nHDFC Transportation and Logistics Fund Direct Growth\nHDFC Technology Fund Direct Growth\nHDFC Pharma And Healthcare Fund Direct Growth\nHDFC Manufacturing Fund Direct Growth\nHDFC Children's Fund Direct Plan\nHDFC Innovation Fund Direct Growth\nHDFC Diversified Equity All Cap Active FoF Direct Growth"
     },
     {
       "chunk_index": 1,
@@ -67,6 +67,13 @@
       "token_count": 103,
       "is_table": false,
       "text": "[HDFC Small Cap Fund Direct Growth | Fund Manager]\nJun 2014 - Present\n\nView details\n\nEducation\n\nMr. Setalvad is a B. Sc and MBA from University of North Carolina.\n\nExperience\n\nPrior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.\n\nAlso manages these schemes\n\nHDFC Mid Cap Fund Direct Growth\n\nHDFC Small Cap Fund Direct Growth\n\nHDFC Children's Fund Direct Plan"
+    },
+    {
+      "chunk_index": 1,
+      "section_category": "benchmark",
+      "token_count": 30,
+      "is_table": false,
+      "text": "[HDFC Small Cap Fund Direct Growth | Benchmark]\nFund benchmark\nBSE 250 SmallCap Total Return Index\nScheme Information Document(SID)"
     },
     {
       "chunk_index": 1,

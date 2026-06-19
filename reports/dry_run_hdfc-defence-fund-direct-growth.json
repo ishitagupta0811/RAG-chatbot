@@ -2,43 +2,43 @@
   "scheme_name": "HDFC Defence Fund Direct Growth",
   "scheme_slug": "hdfc-defence-fund-direct-growth",
   "scheme_stats": {
-    "nav": 29.2,
-    "nav_date": "16 Jun '26",
+    "nav": 30.24,
+    "nav_date": "18 Jun '26",
     "min_sip": 100.0,
     "fund_size_cr": 9724.27,
     "expense_ratio": 0.88,
     "groww_rating": null,
     "riskometer_rating": "Very High"
   },
-  "scraped_at": "2026-06-17T12:44:29Z",
+  "scraped_at": "2026-06-19T15:22:43Z",
   "chunks": [
     {
       "chunk_index": 1,
       "section_category": "fund_overview",
       "token_count": 194,
       "is_table": false,
-      "text": "[HDFC Defence Fund Direct Growth | Fund Overview]\nAbout HDFC Defence Fund Direct Growth\nHDFC Defence Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Priya Ranjan is the Current Fund Manager of HDFC Defence Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 16 Jun 2026 is \u20b929.20. The HDFC Defence Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Exit load of 1%, if redeemed within 1 year.\n...Read more\nInvestment Objective\nThe scheme seeks to provide long-term capital appreciation by investing predominantly in equity and equity related securities of Defence & allied sector companies.\nFund benchmark\nNifty India Defence Total Return Index\nScheme Information Document(SID)"
+      "text": "[HDFC Defence Fund Direct Growth | Fund Overview]\nAbout HDFC Defence Fund Direct Growth\nHDFC Defence Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Priya Ranjan is the Current Fund Manager of HDFC Defence Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 18 Jun 2026 is \u20b930.24. The HDFC Defence Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Exit load of 1%, if redeemed within 1 year.\n...Read more\nInvestment Objective\nThe scheme seeks to provide long-term capital appreciation by investing predominantly in equity and equity related securities of Defence & allied sector companies.\nFund benchmark\nNifty India Defence Total Return Index\nScheme Information Document(SID)"
     },
     {
       "chunk_index": 1,
       "section_category": "nav",
       "token_count": 58,
       "is_table": false,
-      "text": "[HDFC Defence Fund Direct Growth | Nav]\nNAV: 16 Jun '26\n\u20b929.20\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b99,724.27 Cr\nExpense ratio\n0.88%\nRating\n--"
+      "text": "[HDFC Defence Fund Direct Growth | Nav]\nNAV: 18 Jun '26\n\u20b930.24\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b99,724.27 Cr\nExpense ratio\n0.88%\nRating\n--"
     },
     {
       "chunk_index": 1,
       "section_category": "returns",
       "token_count": 197,
       "is_table": false,
-      "text": "[HDFC Defence Fund Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 6M 1Y 3Y All\nFund returns +26.1% +11.7% +42.4% +42.2%\nCategory average (Equity Thematic) -1.9% +1.7% +16.0% --\nRank (Equity Thematic) -- 9 1 --\n\n| Name | 6M | 1Y | 3Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +26.1% | +11.7% | +42.4% | +42.2% |\n| Category average (Equity Thematic) | -1.9% | +1.7% | +16.0% | -- |\n| Rank (Equity Thematic) | -- | 9 | 1 | -- |"
+      "text": "[HDFC Defence Fund Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 6M 1Y 3Y All\nFund returns +32.1% +16.1% +44.0% +43.8%\nCategory average (Equity Thematic) -1.9% +1.7% +16.0% --\nRank (Equity Thematic) -- 7 1 --\n\n| Name | 6M | 1Y | 3Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +32.1% | +16.1% | +44.0% | +43.8% |\n| Category average (Equity Thematic) | -1.9% | +1.7% | +16.0% | -- |\n| Rank (Equity Thematic) | -- | 7 | 1 | -- |"
     },
     {
       "chunk_index": 1,
       "section_category": "expense_ratio",
       "token_count": 59,
       "is_table": false,
-      "text": "[HDFC Defence Fund Direct Growth | Expense Ratio]\nNAV: 16 Jun '26\n\u20b929.20\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b99,724.27 Cr\nExpense ratio\n0.88%\nRating\n--"
+      "text": "[HDFC Defence Fund Direct Growth | Expense Ratio]\nNAV: 18 Jun '26\n\u20b930.24\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b99,724.27 Cr\nExpense ratio\n0.88%\nRating\n--"
     },
     {
       "chunk_index": 1,

@@ -21,7 +21,7 @@ flowchart LR
     SectionClassifier --> Chunker[Section-Aware <br/> Chunker]
     Chunker --> MetadataEnricher[Metadata <br/> Enrichment]
     MetadataEnricher --> Embedder[Embedding <br/> Generator]
-    Embedder --> VectorDB[(Vector DB <br/> Qdrant)]
+    Embedder --> VectorDB[(Vector DB <br/> Chroma Cloud)]
 
     class RawSections input;
     class Cleaner,SectionClassifier,Chunker process;
@@ -39,7 +39,7 @@ The pipeline has **6 sequential stages**:
 | 3 | Section-Aware Chunking | Split content into retrieval-optimized chunks respecting section boundaries |
 | 4 | Metadata Enrichment | Attach structured metadata (scheme, source URL, category, date, etc.) |
 | 5 | Embedding Generation | Convert each chunk into a dense vector using the embedding model |
-| 6 | Vector DB Upsert | Store the vector + payload into Qdrant with deduplication |
+| 6 | Vector DB Upsert | Store the vector + metadata into Chroma Cloud |
 
 ---
 
@@ -272,7 +272,7 @@ Both chunks share the same context header and metadata — only `is_table` diffe
 
 ## 5. Stage 4 — Metadata Enrichment
 
-Every chunk is paired with a **metadata payload** before embedding. This metadata is stored alongside the vector in Qdrant and is used for pre-retrieval filtering, citation generation, and freshness tracking.
+Every chunk is paired with a **metadata payload** before embedding. This metadata is stored alongside the vector in Chroma Cloud and is used for pre-retrieval filtering, citation generation, and freshness tracking.
 
 ### 5.1. Metadata Schema
 
@@ -411,42 +411,24 @@ def embed_chunks(chunks: List[dict]) -> List[dict]:
 
 ## 7. Stage 6 — Vector DB Upsert & Indexing
 
-The final stage persists the embedded chunks into Qdrant for real-time retrieval.
+The final stage persists the embedded chunks into Chroma Cloud for real-time retrieval.
 
-### 7.1. Qdrant Collection Configuration
+### 7.1. Chroma Cloud Collection Configuration
 
 ```python
-from qdrant_client import QdrantClient
-from qdrant_client.models import (
-    VectorParams, Distance, PayloadSchemaType
+import chromadb
+
+# Initialize Chroma Cloud Client
+client = chromadb.CloudClient(
+    tenant="ishitagupta0811",
+    api_key="your-chroma-api-key",
+    database="default_database"
 )
 
-client = QdrantClient(url="http://localhost:6333")
-
-# Create collection (one-time setup)
-client.recreate_collection(
-    collection_name="mutual_fund_chunks",
-    vectors_config=VectorParams(
-        size=384,                     # BAAI/bge-small-en-v1.5 dimensions
-        distance=Distance.COSINE,     # Cosine similarity for normalized vectors
-    ),
-)
-
-# Create payload indexes for fast metadata filtering
-client.create_payload_index(
-    collection_name="mutual_fund_chunks",
-    field_name="scheme_name",
-    field_schema=PayloadSchemaType.KEYWORD,   # Exact match filtering
-)
-client.create_payload_index(
-    collection_name="mutual_fund_chunks",
-    field_name="section_category",
-    field_schema=PayloadSchemaType.KEYWORD,   # Category-based boosting
-)
-client.create_payload_index(
-    collection_name="mutual_fund_chunks",
-    field_name="is_table",
-    field_schema=PayloadSchemaType.BOOL,
+# Get or create collection (one-time setup)
+collection = client.get_or_create_collection(
+    name="mutual_fund_chunks",
+    metadata={"hnsw:space": "cosine"}  # Cosine similarity matching
 )
 ```
 
@@ -455,21 +437,20 @@ client.create_payload_index(
 Using the deterministic `chunk_id`, every upsert is idempotent:
 
 ```python
-from qdrant_client.models import PointStruct
+from typing import List
 
-def upsert_chunks(client: QdrantClient, chunks: List[dict]):
-    points = [
-        PointStruct(
-            id=chunk["metadata"]["chunk_id"],    # Deterministic ID
-            vector=chunk["vector"],
-            payload=chunk["metadata"],
-        )
-        for chunk in chunks
-    ]
+def upsert_chunks(collection, chunks: List[dict]):
+    # Chroma expects lists for ids, embeddings, metadatas, and documents
+    ids = [chunk["metadata"]["chunk_id"] for chunk in chunks]
+    embeddings = [chunk["vector"] for chunk in chunks]
+    metadatas = [chunk["metadata"] for chunk in chunks]
+    documents = [chunk["text"] for chunk in chunks]
     
-    client.upsert(
-        collection_name="mutual_fund_chunks",
-        points=points,
+    collection.upsert(
+        ids=ids,
+        embeddings=embeddings,
+        metadatas=metadatas,
+        documents=documents
     )
 ```
 
@@ -480,10 +461,10 @@ After a full scrape and embed run, the collection looks like:
 ```
 Collection: mutual_fund_chunks
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
- Vectors:        ~80 points
+ Vectors:        ~80 items
  Dimensions:     384
- Distance:       Cosine
- Payload Indexes: scheme_name (keyword), section_category (keyword), is_table (bool)
+ Distance:       Cosine (hnsw:space)
+ Metadata Fields: scheme_name, section_category, is_table
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
  Distribution by scheme_name:
@@ -508,11 +489,64 @@ Collection: mutual_fund_chunks
  └── holdings             5 chunks  (table chunks)
 ```
 
+### 7.4. Chroma Cloud Indexing Mechanics & Tuning
+
+Chroma Cloud abstracts away index management by indexing all features automatically, but key parameters dictate search performance and graph architecture:
+
+1. **Automatic Metadata Indexing**: Chroma Cloud generates search-optimized indexes for all values passed inside the `metadatas` payload list (e.g. `scheme_name`, `section_category`, `is_table`). Queries specifying a `where` clause utilize these indexes for pre-filtering candidate spaces with $O(1)$ lookup speed.
+2. **HNSW Construction Tuning**: You can fine-tune the accuracy and retrieval latency trade-off during collection initialization by overriding default HNSW settings in the metadata payload:
+   - `hnsw:space`: Set to `cosine` for cosine similarity matching of normalized embedding vectors.
+   - `hnsw:construction_ef`: Controls accuracy vs. index building time on upserts (default is `100`, can be increased to `200` for high recall).
+   - `hnsw:M`: The maximum number of connection links per node in the graph (default: `16`, can range from `8` to `64`).
+   - `hnsw:search_ef`: The size of the dynamic candidate list checked during query execution (default: `10`, higher values improve recall at the cost of latency).
+3. **Idempotence & Deduplication**: Vector storage is indexed on the primary unique `ids` list. Upserting a chunk with an already existing `point_id` results in an in-place update of both vector and metadata, preventing duplicate index entries.
+
+### 7.5. Vector Index — Local Chroma (PersistentClient)
+
+For environments where a hosted database is not utilized, the system uses a file-based storage using `chromadb.PersistentClient`.
+
+#### 7.5.1. File Storage Structure
+Both vectors and metadata live under a single directory on disk.
+- **Path**: Configurable via `INGEST_CHROMA_DIR` (default: `data/chroma/`).
+- **Initialization**:
+  ```python
+  import os
+  import chromadb
+  
+  persist_dir = os.getenv("INGEST_CHROMA_DIR", "data/chroma/")
+  os.makedirs(persist_dir, exist_ok=True)
+  client = chromadb.PersistentClient(path=persist_dir)
+  ```
+
+#### 7.5.2. Collection Setup & Dimensions
+- **Collection Name**: Configurable via `INGEST_CHROMA_COLLECTION` (e.g., `mf_faq_chunks`).
+- **Properties**: Vectors are 384 dimensions matching `BAAI/bge-small-en-v1.5` embeddings, using Cosine similarity metric (`hnsw:space: cosine`).
+  ```python
+  collection = client.get_or_create_collection(
+      name=os.getenv("INGEST_CHROMA_COLLECTION", "mf_faq_chunks"),
+      metadata={"hnsw:space": "cosine"}
+  )
+  ```
+
+#### 7.5.3. Registry / Operator Manifest
+Upon completion of each indexing run, the pipeline writes a JSON manifest to the execution output folder:
+```json
+{
+  "embedding_model_id": "BAAI/bge-small-en-v1.5",
+  "run_id": "scrape-run-1781882584",
+  "collection_name": "mf_faq_chunks",
+  "chroma_persist_path": "data/chroma/",
+  "chunk_count": 67,
+  "updated_at": "2026-06-20T02:00:00Z",
+  "indexed_at": "2026-06-20T02:05:00Z"
+}
+```
+This enables deployment orchestration to know exactly which local data directory needs to be copied or mounted for the runtime query retriever.
+
 ---
 
 ## 8. End-to-End Walkthrough: From URL to Indexed Vector
 
-The following traces a single section through all 6 stages:
 
 ```mermaid
 flowchart TD
@@ -527,7 +561,7 @@ flowchart TD
     Classify --> Chunk["Stage 3: ≤500 tokens → Single Chunk <br/> Prepend: [HDFC Defence Fund | Exit Load]"]
     Chunk --> Meta["Stage 4: Attach Metadata <br/> chunk_id, source_url, scheme_name, etc."]
     Meta --> Embed["Stage 5: bge-small-en-v1.5 <br/> → 384-dim vector"]
-    Embed --> Store["Stage 6: Upsert to Qdrant <br/> ID: hdfc-defence-fund__exit_load__001"]
+    Embed --> Store["Stage 6: Upsert to Chroma Cloud <br/> ID: hdfc-defence-fund__exit_load__001"]
 
     class Scrape,Clean,Classify,Chunk,Meta,Embed,Store stage;
     class URL,Raw data;
@@ -543,7 +577,7 @@ flowchart TD
 | **Stage 3 Output** | `"[HDFC Defence Fund – Direct Growth \| Exit Load]\nExit Load: If units are redeemed within 1 year from the date of allotment — 1% of applicable NAV. If redeemed after 1 year — Nil."` (142 tokens, single chunk) |
 | **Stage 4 Output** | Metadata payload attached (see Section 5.1) |
 | **Stage 5 Output** | `[0.0123, -0.0456, 0.0789, ...]` (384 floats) |
-| **Stage 6 Output** | Upserted to Qdrant as point ID `hdfc-defence-fund-direct-growth__exit_load__001` |
+| **Stage 6 Output** | Upserted to Chroma Cloud as item ID `hdfc-defence-fund-direct-growth__exit_load__001` |
 
 ---
 
@@ -555,7 +589,7 @@ flowchart TD
 | Section has < 50 tokens | Merge with the next section of the same scheme. If it's the last section, keep it as-is with a `"short_chunk": true` metadata flag. |
 | Table has no headers | Infer headers from column content or use generic `Col 1, Col 2, ...` headers. Log for manual review. |
 | Embedding error (local execution failure) | Retry with exponential backoff. If local inference fails repeatedly, skip block and log error. Already-embedded chunks from this run are NOT rolled back. |
-| Qdrant upsert fails | Retry up to 3 times. On persistent failure, write the failed chunks to a local JSON fallback file for manual re-ingestion. |
+| Chroma upsert fails | Retry up to 3 times. On persistent failure, write the failed chunks to a local JSON fallback file for manual re-ingestion. |
 | Duplicate section scraped (e.g., Groww page shows same data twice) | Deterministic `chunk_id` ensures the duplicate overwrites the original — no extra vectors created. |
 | A scheme page adds a completely new section type | The section classifier falls back to `"general_info"`. The chunk is still indexed and retrievable; the team should update the taxonomy periodically. |
 
@@ -567,7 +601,7 @@ flowchart TD
 | :--- | :--- | :--- |
 | Tokenizer | HuggingFace `AutoTokenizer` | Pretrained `BAAI/bge-small-en-v1.5` tokenizer with `tiktoken` fallback. |
 | Embedding Model | `BAAI/bge-small-en-v1.5` | 384 dimensions, runs locally via `sentence-transformers`. |
-| Vector DB | `Qdrant` (via `qdrant-client`) | Local Docker or Qdrant Cloud. Payload indexing on `scheme_name`, `section_category`. |
+| Vector DB | `Chroma` (via `chromadb`) | Chroma Cloud (trychroma.com) or local client. Payload indexing is automatic. |
 | Chunking | Custom Python module | Section-aware + recursive fallback. Uses model tokenizer for token counting. |
 | Table Parser | `BeautifulSoup4` or custom HTML-to-Markdown converter | Converts `<table>` elements to Markdown pipe syntax. |
 | Hashing | `hashlib` (SHA-256) | For content deduplication and change detection. |

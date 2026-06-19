@@ -2,43 +2,43 @@
   "scheme_name": "HDFC Silver ETF FoF Direct Growth",
   "scheme_slug": "hdfc-silver-etf-fof-direct-growth",
   "scheme_stats": {
-    "nav": 40.78,
-    "nav_date": "16 Jun '26",
+    "nav": 39.71,
+    "nav_date": "18 Jun '26",
     "min_sip": 100.0,
     "fund_size_cr": 4893.86,
     "expense_ratio": 0.22,
     "groww_rating": null,
     "riskometer_rating": "Very High"
   },
-  "scraped_at": "2026-06-17T12:44:05Z",
+  "scraped_at": "2026-06-19T15:22:04Z",
   "chunks": [
     {
       "chunk_index": 1,
       "section_category": "fund_overview",
       "token_count": 208,
       "is_table": false,
-      "text": "[HDFC Silver ETF FoF Direct Growth | Fund Overview]\nAbout HDFC Silver ETF FoF Direct Growth\nHDFC Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 16 Jun 2026 is \u20b940.78. The HDFC Silver ETF FoF Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1%, if redeemed within 15 days.\n...Read more\nInvestment Objective\nThe scheme is seek to capital appreciation by investing in units of HDFC Silver ETF (HSETF).\nFund benchmark\nDomestic Price of Silver\nScheme Information Document(SID)"
+      "text": "[HDFC Silver ETF FoF Direct Growth | Fund Overview]\nAbout HDFC Silver ETF FoF Direct Growth\nHDFC Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of \u20b99,34,238 Cr and the Latest NAV as of 18 Jun 2026 is \u20b939.71. The HDFC Silver ETF FoF Direct Growth is rated Very High risk. Minimum SIP Investment is set to \u20b9100. Minimum Lumpsum Investment is \u20b9100. Exit load of 1%, if redeemed within 15 days.\n...Read more\nInvestment Objective\nThe scheme is seek to capital appreciation by investing in units of HDFC Silver ETF (HSETF).\nFund benchmark\nDomestic Price of Silver\nScheme Information Document(SID)"
     },
     {
       "chunk_index": 1,
       "section_category": "nav",
       "token_count": 60,
       "is_table": false,
-      "text": "[HDFC Silver ETF FoF Direct Growth | Nav]\nNAV: 16 Jun '26\n\u20b940.78\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b94,893.86 Cr\nExpense ratio\n0.22%\nRating\n--"
+      "text": "[HDFC Silver ETF FoF Direct Growth | Nav]\nNAV: 18 Jun '26\n\u20b939.71\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b94,893.86 Cr\nExpense ratio\n0.22%\nRating\n--"
     },
     {
       "chunk_index": 1,
       "section_category": "returns",
       "token_count": 199,
       "is_table": false,
-      "text": "[HDFC Silver ETF FoF Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 6M 1Y 3Y All\nFund returns +27.0% +125.8% +48.3% +47.6%\nCategory average (Commodities Silver) +115.7% +154.8% +47.1% --\nRank (Commodities Silver) -- 6 3 --\n\n| Name | 6M | 1Y | 3Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +27.0% | +125.8% | +48.3% | +47.6% |\n| Category average (Commodities Silver) | +115.7% | +154.8% | +47.1% | -- |\n| Rank (Commodities Silver) | -- | 6 | 3 | -- |"
+      "text": "[HDFC Silver ETF FoF Direct Growth | Returns]\nReturns and rankings\nAnnualised returns\nAbsolute returns\nName 6M 1Y 3Y All\nFund returns +18.2% +114.2% +46.9% +46.4%\nCategory average (Commodities Silver) +115.7% +154.8% +47.1% --\nRank (Commodities Silver) -- 8 5 --\n\n| Name | 6M | 1Y | 3Y | All |\n| --- | --- | --- | --- | --- |\n| Fund returns | +18.2% | +114.2% | +46.9% | +46.4% |\n| Category average (Commodities Silver) | +115.7% | +154.8% | +47.1% | -- |\n| Rank (Commodities Silver) | -- | 8 | 5 | -- |"
     },
     {
       "chunk_index": 1,
       "section_category": "expense_ratio",
       "token_count": 61,
       "is_table": false,
-      "text": "[HDFC Silver ETF FoF Direct Growth | Expense Ratio]\nNAV: 16 Jun '26\n\u20b940.78\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b94,893.86 Cr\nExpense ratio\n0.22%\nRating\n--"
+      "text": "[HDFC Silver ETF FoF Direct Growth | Expense Ratio]\nNAV: 18 Jun '26\n\u20b939.71\nMin. for SIP\n\u20b9100\nFund size (AUM)\n\u20b94,893.86 Cr\nExpense ratio\n0.22%\nRating\n--"
     },
     {
       "chunk_index": 1,

@@ -1,0 +1,64 @@
+{
+  "run_id": "scrape-run-1781882524",
+  "trigger_type": "manual_cli",
+  "started_at": "2026-06-19T15:22:04Z",
+  "completed_at": "2026-06-19T15:23:04Z",
+  "status": "success",
+  "total_urls": 5,
+  "urls_updated": 5,
+  "urls_skipped": 0,
+  "urls_failed": 0,
+  "chunks_upserted": 67,
+  "details": [
+    {
+      "url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
+      "scheme_slug": "hdfc-silver-etf-fof-direct-growth",
+      "status": "dry_run_success",
+      "sections_checked": 9,
+      "sections_updated": 9,
+      "sections_skipped": 0,
+      "chunks_added": 10,
+      "error": null
+    },
+    {
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+      "scheme_slug": "hdfc-mid-cap-fund-direct-growth",
+      "status": "dry_run_success",
+      "sections_checked": 9,
+      "sections_updated": 9,
+      "sections_skipped": 0,
+      "chunks_added": 15,
+      "error": null
+    },
+    {
+      "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "scheme_slug": "hdfc-equity-fund-direct-growth",
+      "status": "dry_run_success",
+      "sections_checked": 9,
+      "sections_updated": 9,
+      "sections_skipped": 0,
+      "chunks_added": 15,
+      "error": null
+    },
+    {
+      "url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
+      "scheme_slug": "hdfc-defence-fund-direct-growth",
+      "status": "dry_run_success",
+      "sections_checked": 9,
+      "sections_updated": 9,
+      "sections_skipped": 0,
+      "chunks_added": 11,
+      "error": null
+    },
+    {
+      "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+      "scheme_slug": "hdfc-small-cap-fund-direct-growth",
+      "status": "dry_run_success",
+      "sections_checked": 9,
+      "sections_updated": 9,
+      "sections_skipped": 0,
+      "chunks_added": 16,
+      "error": null
+    }
+  ]
+}

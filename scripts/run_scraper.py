@@ -78,8 +78,9 @@ def main():
     
     # Check variables
     openai_key = os.getenv("OPENAI_API_KEY")
-    qdrant_url = os.getenv("QDRANT_URL")
-    qdrant_key = os.getenv("QDRANT_API_KEY")
+    chroma_key = os.getenv("CHROMA_API_KEY")
+    chroma_tenant = os.getenv("CHROMA_TENANT")
+    chroma_database = os.getenv("CHROMA_DATABASE")
 
     db_enabled = not args.dry_run
 
@@ -89,7 +90,11 @@ def main():
 
         try:
             embedder = Embedder(api_key=openai_key)
-            vector_store = VectorStore(url=qdrant_url, api_key=qdrant_key)
+            vector_store = VectorStore(
+                api_key=chroma_key,
+                tenant=chroma_tenant,
+                database=chroma_database
+            )
             
             # Verify and prepare vector store collection
             vector_store.verify_collection()
@@ -97,7 +102,7 @@ def main():
             logger.error(f"Failed to initialize database/embedder connections: {e}")
             sys.exit(1)
     else:
-        logger.info("Dry run mode enabled. Data will be scraped and chunked but NOT uploaded to Qdrant.")
+        logger.info("Dry run mode enabled. Data will be scraped and chunked but NOT uploaded to Chroma.")
         embedder = None
         vector_store = None
 
@@ -138,10 +143,10 @@ def main():
         }
 
         try:
-            # 1. Fetch current hashes from Qdrant to perform delta comparison
+            # 1. Fetch current hashes from Chroma to perform delta comparison
             existing_hashes = {}
             if db_enabled:
-                logger.info(f"Fetching current hashes from Qdrant for scheme: {scheme_slug}")
+                logger.info(f"Fetching current hashes from Chroma for scheme: {scheme_slug}")
                 existing_hashes = vector_store.get_existing_section_hashes(scheme_slug)
             
             # 2. Run scraping module
@@ -198,7 +203,7 @@ def main():
                     # C. Clear old chunks for this section to prevent orphans
                     vector_store.delete_section_chunks(scheme_slug, category)
                     
-                    # D. Store chunks and vectors into Qdrant
+                    # D. Store chunks and vectors into Chroma
                     vector_store.upsert_chunks(
                         chunks=chunks,
                         vectors=vectors,
